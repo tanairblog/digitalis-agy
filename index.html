@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="hu" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digitális kokain vagy berögzült szokás? | TanárBlog</title>
+  <meta name="description" content="Mit mutat valójában a tudomány a képernyőkről, a digitális függőségről, az agyi képalkotókról, a figyelemről, a társas kapcsolatokról és a tanulásról?">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Reading Progress Bar -->
+  <div id="progress-container" aria-hidden="true">
+    <div id="progress-bar"></div>
+  </div>
+
+  <!-- Sticky Navigation & Reader Controls -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <a class="brand-link" href="https://tanarblog.hu/" target="_blank" rel="noopener noreferrer">TanárBlog</a>
+        <span class="brand-sep" aria-hidden="true">|</span>
+        <span class="brand-subtitle">Digitális eszközök, agy és viselkedés</span>
+      </div>
+
+      <nav class="view-switcher" aria-label="Nézetváltás">
+        <button type="button" class="view-btn active" data-view="linear">Folyamatos cikk</button>
+        <button type="button" class="view-btn" data-view="focus">Témakör fókusz</button>
+        <button type="button" class="view-btn" data-view="matrix">Összehasonlító mátrix</button>
+      </nav>
+
+      <div class="reader-controls" aria-label="Olvasási beállítások">
+        <div class="control-group" aria-label="Betűméret">
+          <button type="button" class="ctrl-btn" id="font-dec" title="Kisebb betűméret">A-</button>
+          <button type="button" class="ctrl-btn" id="font-inc" title="Nagyobb betűméret">A+</button>
+        </div>
+
+        <div class="control-group" aria-label="Betűtípus">
+          <button type="button" class="ctrl-btn" id="font-toggle" title="Betűtípus váltása (szerifes / talpatlan)">Aa (Sans)</button>
+        </div>
+
+        <div class="control-group" aria-label="Színtéma">
+          <button type="button" class="ctrl-btn active" data-theme-btn="light" title="Világos mód">V</button>
+          <button type="button" class="ctrl-btn" data-theme-btn="sepia" title="Szépia mód">Sz</button>
+          <button type="button" class="ctrl-btn" data-theme-btn="dark" title="Sötét mód">Sö</button>
+        </div>
+
+        <button type="button" class="tts-btn" id="tts-toggle" aria-pressed="false" title="Aktuális nézet felolvasása">Felolvasás</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <!-- Hero Header -->
+    <section class="hero-section">
+      <div class="hero-pill">TanárBlog</div>
+      <h1 class="hero-title">Digitális kokain vagy berögzült szokás? Mit mutat valójában a tudomány a képernyőkről?</h1>
+      <div class="hero-lead-card">
+        Az okostelefonokról és a közösségi médiáról szóló közbeszéd gyakran két véglet között mozog: az „aranyhal-figyelemmel” riogató pánik és a legyintő bagatellizálás között. A szisztematikus áttekintések, metaanalízisek, randomizált kísérletek és nagymintás longitudinális agykutatások ennél jóval árnyaltabb képet rajzolnak ki — a hatásokat nem önmagában a nyers „képernyőidő”, hanem a felület dizájnja, az egyéni sérülékenység és a kiszorított offline tevékenységek döntik el.
+      </div>
+      <div class="hero-meta">
+        <span>~10 perc olvasási idő</span>
+        <span class="meta-dot" aria-hidden="true">•</span>
+        <span>6 témakör</span>
+        <span class="meta-dot" aria-hidden="true">•</span>
+        <span>Nagyítható SVG ábrák</span>
+        <span class="meta-dot" aria-hidden="true">•</span>
+        <span>Mítosz vs. valóság</span>
+        <span class="meta-dot" aria-hidden="true">•</span>
+        <span>Interaktív kislexikon</span>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         VIEW 1: FOLYAMATOS CIKK (LINEAR LAYOUT)
+         ==================================================================== -->
+    <div id="view-linear" class="view-panel active">
+      <div class="linear-layout">
+        <!-- Sticky Table of Contents -->
+        <aside class="toc-sidebar" aria-label="Tartalomjegyzék">
+          <h2 class="toc-title">Tartalomjegyzék</h2>
+          <ul class="toc-list">
+            <li><a class="toc-link active" href="#topic-1">1. Függőség vagy szokás?</a></li>
+            <li><a class="toc-link" href="#topic-2">2. Az agy és a dopamin-mítosz</a></li>
+            <li><a class="toc-link" href="#topic-3">3. Figyelem, rövid videók és mentális egészség</a></li>
+            <li><a class="toc-link" href="#topic-4">4. Társas kapcsolatok, „phubbing” és algoritmusok</a></li>
+            <li><a class="toc-link" href="#topic-5">5. Tanulás, olvasás és képernyők az osztályteremben</a></li>
+            <li><a class="toc-link" href="#topic-6">6. Mi működik valóban? Súrlódás és terápia</a></li>
+            <li><a class="toc-link" href="#myth-section">Mítosz vs. valóság</a></li>
+            <li><a class="toc-link" href="#lexicon-section">Kislexikon</a></li>
+          </ul>
+        </aside>
+
+        <!-- Main Article Column -->
+        <div class="article-column">
+          <!-- ==================== CHAPTER 1 ==================== -->
+          <article id="topic-1" class="topic-section" data-chapter-index="0" data-short-title="1. Függőség vagy szokás?">
+            <span class="chapter-eyebrow">1. fejezet</span>
+            <h2>Függőség vagy meggyőző dizájn? A klinikai valóság és a mérési válság</h2>
+
+            <div class="takeaway-box">
+              <span class="takeaway-label">Kulcsgondolat</span>
+              <p>A kifejezetten digitális tevékenységek közül ma kizárólag a <span class="glossary-term" tabindex="0" data-term="bno-igd">videójáték-zavar (Gaming Disorder)</span> hivatalos BNO-11 diagnózis (szigorú kritériumokkal ~2–3%), míg a mindennapi okostelefon- és közösségimédia-túlhasználat többsége inkább környezeti ingerekhez kötött szokás és önszabályozási probléma.</p>
+            </div>
+
+            <figure class="figure-block" tabindex="0" role="button" aria-label="1. ábra nagyítása: Előfordulási becslések és önbevallási torzítás" data-lightbox-title="1. ábra — Diagnosztikai szigorúság és önbevallási torzítás">
+              <div class="figure-stage">
+                <svg viewBox="0 0 760 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sávdiagram a digitális függőség előfordulási becsléseiről diagnosztikai szigorúság szerint és az önbevallás pontosságáról">
+                  <!-- Panel A Header -->
+                  <text x="16" y="24" font-size="14" class="svg-title">A. Globális előfordulási becslések diagnosztikai szigorúság szerint</text>
+                  <text x="16" y="42" font-size="11" class="svg-subtitle">Metaanalitikus becslések (%), csökkenő sorrendben — a 95%-os konfidenciaintervallumokkal</text>
+
+                  <!-- Legend A -->
+                  <rect x="16" y="54" width="11" height="11" rx="2" fill="var(--chart-orange)"/>
+                  <text x="32" y="64" font-size="10.5" class="svg-sublabel">Tág szűrőskálák (legmagasabb becslések)</text>
+                  <rect x="255" y="54" width="11" height="11" rx="2" fill="var(--chart-gray)"/>
+                  <text x="271" y="64" font-size="10.5" class="svg-sublabel">Átlagos szűrőskálák / DSM-5</text>
+                  <rect x="445" y="54" width="11" height="11" rx="2" fill="var(--chart-blue)"/>
+                  <text x="461" y="64" font-size="10.5" class="svg-sublabel">Szigorú kritériumok / reprezentatív minták</text>
+
+                  <!-- Vertical gridlines (x: 270 = 0%, scale: 11.4px per 1%, 35% = 669) -->
+                  <g stroke="var(--chart-grid)" stroke-width="1" stroke-dasharray="3,3">
+                    <line x1="270" y1="78" x2="270" y2="328"/>
+                    <line x1="327" y1="78" x2="327" y2="328"/>
+                    <line x1="384" y1="78" x2="384" y2="328"/>
+                    <line x1="441" y1="78" x2="441" y2="328"/>
+                    <line x1="498" y1="78" x2="498" y2="328"/>
+                    <line x1="555" y1="78" x2="555" y2="328"/>
+                    <line x1="612" y1="78" x2="612" y2="328"/>
+                    <line x1="669" y1="78" x2="669" y2="328"/>
+                  </g>
+
+                  <!-- Bars Panel A -->
+                  <!-- 1. Okostelefon 26.99% (CI 22.73-31.73) -->
+                  <text x="261" y="95" text-anchor="end" font-size="10.5" class="svg-label">Okostelefon (Meng 2022, szűrőskálák)</text>
+                  <rect x="270" y="83" width="307.7" height="16" rx="3" fill="var(--chart-orange)"/>
+                  <line x1="529.1" y1="91" x2="631.7" y2="91" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <line x1="529.1" y1="87" x2="529.1" y2="95" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <line x1="631.7" y1="87" x2="631.7" y2="95" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <text x="640" y="95" font-size="10.8" class="svg-val">26,99%</text>
+
+                  <!-- 2. Közösségi média mérsékelt 25.0% -->
+                  <text x="261" y="122" text-anchor="end" font-size="10.5" class="svg-label">Közösségi média (Cheng 2021, mérsékelt)</text>
+                  <rect x="270" y="110" width="285" height="16" rx="3" fill="var(--chart-orange)"/>
+                  <text x="563" y="122" font-size="10.8" class="svg-val">25,0%</text>
+
+                  <!-- 3. Közösségi média pooled 17.42% (CI 12.42-23.89) -->
+                  <text x="261" y="149" text-anchor="end" font-size="10.5" class="svg-label">Közösségi média (Meng 2022, szűrőskálák)</text>
+                  <rect x="270" y="137" width="198.6" height="16" rx="3" fill="var(--chart-gray)"/>
+                  <line x1="411.6" y1="145" x2="542.3" y2="145" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <line x1="411.6" y1="141" x2="411.6" y2="149" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <line x1="542.3" y1="141" x2="542.3" y2="149" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <text x="550" y="149" font-size="10.8" class="svg-val">17,42%</text>
+
+                  <!-- 4. Internet 14.22% -->
+                  <text x="261" y="176" text-anchor="end" font-size="10.5" class="svg-label">Internet (Meng 2022, szűrőskálák)</text>
+                  <rect x="270" y="164" width="162.1" height="16" rx="3" fill="var(--chart-gray)"/>
+                  <text x="440" y="176" font-size="10.8" class="svg-val">14,22%</text>
+
+                  <!-- 5. Gaming DSM-5 7.9% (CI 6.6-9.2) -->
+                  <text x="261" y="203" text-anchor="end" font-size="10.5" class="svg-label">Videójáték-zavar (DSM-5 kritériumok)</text>
+                  <rect x="270" y="191" width="90.1" height="16" rx="3" fill="var(--chart-gray)"/>
+                  <line x1="345.2" y1="199" x2="374.9" y2="199" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <line x1="345.2" y1="195" x2="345.2" y2="203" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <line x1="374.9" y1="195" x2="374.9" y2="203" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <text x="383" y="203" font-size="10.8" class="svg-val">7,9%</text>
+
+                  <!-- 6. Közösségi média szigorú 5.0% -->
+                  <text x="261" y="230" text-anchor="end" font-size="10.5" class="svg-label">Közösségi média (Cheng 2021, szigorú)</text>
+                  <rect x="270" y="218" width="57" height="16" rx="3" fill="var(--chart-blue)"/>
+                  <text x="335" y="230" font-size="10.8" class="svg-val">5,0%</text>
+
+                  <!-- 7. Gaming ICD-11 3.0% (CI 2.1-3.9) -->
+                  <text x="261" y="257" text-anchor="end" font-size="10.5" class="svg-label">Videójáték-zavar (BNO-11 kritériumok)</text>
+                  <rect x="270" y="245" width="34.2" height="16" rx="3" fill="var(--chart-blue)"/>
+                  <line x1="293.9" y1="253" x2="314.5" y2="253" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <line x1="293.9" y1="249" x2="293.9" y2="257" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <line x1="314.5" y1="249" x2="314.5" y2="257" stroke="var(--brand-primary)" stroke-width="1.5"/>
+                  <text x="322" y="257" font-size="10.8" class="svg-val">3,0%</text>
+
+                  <!-- 8. Gaming reprezentatív 2.4% -->
+                  <text x="261" y="284" text-anchor="end" font-size="10.5" class="svg-label">Videójáték-zavar (Kim 2022, repr.)</text>
+                  <rect x="270" y="272" width="27.4" height="16" rx="3" fill="var(--chart-blue)"/>
+                  <text x="305" y="284" font-size="10.8" class="svg-val">2,4%</text>
+
+                  <!-- 9. Gaming szigorú 1.96% -->
+                  <text x="261" y="311" text-anchor="end" font-size="10.5" class="svg-label">Videójáték-zavar (szigorú mintavétel)</text>
+                  <rect x="270" y="299" width="22.3" height="16" rx="3" fill="var(--chart-blue)"/>
+                  <text x="300" y="311" font-size="10.8" class="svg-val">1,96%</text>
+
+                  <!-- X axis labels -->
+                  <g font-size="10" class="svg-axis" text-anchor="middle">
+                    <text x="270" y="344">0%</text>
+                    <text x="327" y="344">5%</text>
+                    <text x="384" y="344">10%</text>
+                    <text x="441" y="344">15%</text>
+                    <text x="498" y="344">20%</text>
+                    <text x="555" y="344">25%</text>
+                    <text x="612" y="344">30%</text>
+                    <text x="669" y="344">35%</text>
+                  </g>
+
+                  <!-- Divider -->
+                  <line x1="16" y1="362" x2="744" y2="362" stroke="var(--border-color)" stroke-width="1"/>
+
+                  <!-- Panel B Header -->
+                  <text x="16" y="384" font-size="14" class="svg-title">B. Mérési szakadék: önbevallás vs. objektív eszköznapló (Parry et al., 2021)</text>
+
+                  <!-- Left Card: Correlations -->
+                  <rect x="16" y="396" width="372" height="112" rx="10" fill="var(--bg-elevated)" stroke="var(--border-color)"/>
+                  <text x="30" y="416" font-size="11" class="svg-label">Korreláció a tényleges naplózott idővel (Pearson r; 1,0 = tökéletes)</text>
+
+                  <!-- Scale inside left card: x=30 (0.0) to x=250 (1.0), 220px -->
+                  <text x="30" y="438" font-size="10.5" class="svg-sublabel">Becsült vs. naplózott használati idő</text>
+                  <rect x="30" y="443" width="220" height="12" rx="3" fill="var(--chart-grid)"/>
+                  <rect x="30" y="443" width="83.6" height="12" rx="3" fill="var(--chart-red)"/>
+                  <line x1="102.6" y1="449" x2="122.4" y2="449" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <text x="258" y="453" font-size="11" class="svg-val">r = 0,38 (0,33–0,42)</text>
+
+                  <text x="30" y="476" font-size="10.5" class="svg-sublabel">Problémás skála vs. naplózott idő</text>
+                  <rect x="30" y="481" width="220" height="12" rx="3" fill="var(--chart-grid)"/>
+                  <rect x="30" y="481" width="55" height="12" rx="3" fill="var(--chart-red)"/>
+                  <line x1="71.8" y1="487" x2="98.2" y2="487" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <text x="258" y="491" font-size="11" class="svg-val">r = 0,25 (0,19–0,31)</text>
+
+                  <!-- Right Card: 6.1% accuracy -->
+                  <rect x="404" y="396" width="340" height="112" rx="10" fill="var(--bg-elevated)" stroke="var(--border-color)"/>
+                  <text x="420" y="416" font-size="11" class="svg-label">Átlagos önbevallás pontossága (±5%-on belül)</text>
+                  <text x="420" y="448" font-size="26" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-red)">6,1%</text>
+                  <text x="492" y="437" font-size="10.2" class="svg-sublabel">49 összehasonlításból csak 3 volt pontos.</text>
+                  <text x="492" y="452" font-size="10.2" class="svg-sublabel">A hibák egyenlően oszlanak két irányba.</text>
+
+                  <!-- Stacked bar: 47% | 6.1% | 47% width=308 -->
+                  <rect x="420" y="468" width="144.5" height="12" rx="3" fill="var(--chart-gray-soft)"/>
+                  <rect x="565.5" y="468" width="19" height="12" rx="2" fill="var(--chart-red)"/>
+                  <rect x="585.5" y="468" width="142.5" height="12" rx="3" fill="var(--chart-gray-soft)"/>
+                  <text x="420" y="496" font-size="9.8" class="svg-axis">47% alulbecsül</text>
+                  <text x="575" y="496" text-anchor="middle" font-size="9.8" font-weight="700" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-red)">6,1%</text>
+                  <text x="728" y="496" text-anchor="end" font-size="9.8" class="svg-axis">47% felülbecsül</text>
+                </svg>
+              </div>
+              <figcaption class="figure-footer">
+                <span class="figure-caption">1. ábra: Szigorú klinikai kritériumokkal a „függőségi” arányok töredékükre esnek vissza, az önbevallás pedig alig 6,1%-ban pontos ±5%-on belül.</span>
+                <span class="zoom-badge">Nagyítás</span>
+              </figcaption>
+            </figure>
+
+            <p>A pszichiátriai osztályozási rendszerek éles határt húznak a gyakori eszközhasználat, a problémás túlhasználat és a valódi klinikai viselkedési függőség között. Az Egészségügyi Világszervezet <strong>BNO-11</strong> rendszere a kifejezetten digitális tevékenységek közül ma kizárólag a <strong>videójáték-zavart</strong> (<em>Gaming Disorder</em>) ismeri el önálló mentális zavarként (az online formával is rendelkező szerencsejáték-zavar mellett). A diagnózishoz legalább 12 hónapon át fennálló kontrollvesztés, más életérdekek háttérbe szorulása, a negatív következmények ellenére folytatott játék és klinikailag jelentős funkcióromlás szükséges. Az amerikai <strong>DSM-5-TR</strong> ezzel szemben az <em>Internet Gaming Disorder</em> (IGD) kategóriát egyelőre csak „további vizsgálatot igénylő állapotként” tartja nyilván.</p>
+
+            <p>Sem a BNO-11, sem a DSM-5-TR nem ismeri el önálló diagnózisként az „okostelefon-függőséget” vagy a „közösségimédia-függőséget”. A szakirodalom kritikusai (többek között Panova és Carbonell, Billieux, valamint Kardefelt-Winther) hangsúlyozzák, hogy az „okostelefon-függőség” címke összemossa a hardveres eszközt a rajta végzett eltérő tevékenységekkel, és túlpatologizálja a hétköznapi szokásokat. Ezért a kutatók többsége a <em>problémás okostelefon-használat</em> (PSU) és a <em>problémás közösségimédia-használat</em> (PSMU) kifejezéseket használja.</p>
+
+            <h3>Miért szórnak a „függőségi” adatok 1% és 30% között?</h3>
+            <p>A sajtóban gyakran megjelenő, 25–40%-os riasztó becslések nem tömeges klinikai járványt, hanem mérési és küszöbérték-különbségeket tükröznek. Meng és munkatársai (2022) 504 vizsgálat több mint 2 millió résztvevőjének szűrőskálái alapján 26,99%-os okostelefon-, 17,42%-os közösségimédia- és 14,22%-os internetfüggőségi arányt összesítettek — ám a szűrőkérdőívek nem jelentenek klinikai diagnózist. Amikor Cheng és munkatársai (2021) 32 ország 34 798 válaszadójánál megvizsgálták a besorolás szigorúságát, a közösségimédia-függőség aránya ötszörösére csökkent: 25%-ról 5%-ra. Egy reprezentatív amerikai felnőtt mintán (1 989 fő) kifejezett funkcióromlási feltétel mellett a problémás okostelefon-használat mindössze 0,75–1,2%-nak bizonyult. Még a legjobban vizsgált videójáték-zavarnál is a DSM-5 kritériumok 7,9%-os, míg a szigorúbb BNO-11 kritériumok 3,0%-os (reprezentatív lakossági mintákban 1,96–2,4%-os) arányt adnak.</p>
+
+            <p>A torzítást tovább súlyosbítja az önbevallás megbízhatatlansága. Parry és munkatársai (2021, <em>Nature Human Behaviour</em>) 106 hatásméretet összesítő metaanalízise kimutatta, hogy a saját bevallás szerinti médiahasználat csak mérsékelten korrelál az objektív szoftveres naplóval (<strong>r = 0,38</strong>), és az átlagos becslések csupán az esetek <strong>6,1%-ában</strong> estek ±5%-on belülre a tényleges időhöz képest. A problémás használatot mérő skálák még gyengébb kapcsolatot mutattak a valós idővel (<strong>r = 0,25</strong>), ráadásul a depressziós válaszadók szisztematikusan felülbecsülik a képernyőidejüket.</p>
+
+            <h3>Szokásformálás, jutalomtanulás és végtelen görgetés</h3>
+            <p>Ha a legtöbb felhasználó nem klinikailag függő, miért mégis olyan nehéz letenni a telefont? A magyarázat az automatizált szokásformálás és a meggyőző felületi dizájn találkozásában rejlik. Lindström és munkatársai (2021, <em>Nature Communications</em>) kimutatták, hogy a közösségimédia-posztolás formális jutalomtanulási szabályokat követ: a felhasználók a változó társas visszajelzések (lájkok) üteméhez igazítják aktivitásukat. A <strong>végtelen görgetés</strong> és az automatikus lejátszás eltünteti a természetes megállási pontokat, az érzelmi menekülés (stressz vagy unalom elől) pedig negatív megerősítéssel rögzíti az ellenőrzési reflexet — miközben kísérletek szerint a videók közötti gyors lapozás gyakran éppen fokozza az unalmat.</p>
+
+            <div class="citations-box">
+              <h3 class="citations-title">Tudományos hivatkozások</h3>
+              <div class="citation-pills">
+                <a class="citation-link" href="https://pubmed.ncbi.nlm.nih.gov/35150965/" target="_blank" rel="noopener noreferrer">Meng et al. (2022) — Globális prevalencia <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://gwern.net/doc/psychology/2021-parry.pdf" target="_blank" rel="noopener noreferrer">Parry et al. (2021) — Nature Human Behaviour <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11203952/" target="_blank" rel="noopener noreferrer">DSM-5 vs. BNO-11 metaanalízis (2024) <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6174603/" target="_blank" rel="noopener noreferrer">Panova &amp; Carbonell (2018) — PMC <span class="citation-ext" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== CHAPTER 2 ==================== -->
+          <article id="topic-2" class="topic-section" data-chapter-index="1" data-short-title="2. Az agy és a dopamin-mítosz">
+            <span class="chapter-eyebrow">2. fejezet</span>
+            <h2>„Digitális kokain” és az agy: mit mutatnak valójában a képalkotók?</h2>
+
+            <div class="takeaway-box">
+              <span class="takeaway-label">Kulcsgondolat</span>
+              <p>A dopamin nem lemeríthető „örömtartály”, hanem <span class="glossary-term" tabindex="0" data-term="rpe">előrejelzési hibajelző</span>; a nagymintás, hosszanti agykutatások szerint a képernyőidő agyszerkezeti hatása elenyésző.</p>
+            </div>
+
+            <figure class="figure-block" tabindex="0" role="button" aria-label="2. ábra nagyítása: Fronto-sztriatális körök és dopamin előrejelzési hiba" data-lightbox-title="2. ábra — Fronto-sztriatális hálózatok és a dopamin előrejelzési hibajelzése">
+              <div class="figure-stage">
+                <svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Infografika a viselkedési függőségek három fronto-sztriatális fázisáról, a dopamin léptékéről és a jutalom-előrejelzési hibáról">
+                  <text x="16" y="24" font-size="14" class="svg-title">A. A viselkedési függőségek fázisspecifikus fronto-sztriatális hálózatai (50 fMRI vizsgálat)</text>
+                  <text x="16" y="42" font-size="11" class="svg-subtitle">Nincs egyetlen „függőségközpont”: a három I-PACE szakasz eltérő agyterületeket aktivál</text>
+
+                  <!-- Stylized Sagittal Brain Diagram (Centered at x=380, y=155) -->
+                  <g transform="translate(275, 58)">
+                    <!-- Outer Cortex Silhouette -->
+                    <path d="M 35 128 C 12 118, 6 88, 16 62 C 28 30, 68 12, 114 14 C 160 16, 198 42, 204 82 C 208 112, 192 140, 166 146 C 148 150, 134 144, 126 154 C 122 162, 128 176, 118 184 C 106 192, 92 184, 90 168 C 88 152, 74 146, 56 144 C 44 142, 42 132, 35 128 Z" fill="var(--bg-elevated)" stroke="var(--border-color)" stroke-width="2"/>
+                    <!-- Inner Callosum / Midbrain contour -->
+                    <path d="M 64 98 C 76 74, 124 72, 146 94 C 132 90, 88 90, 74 108 Z" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.2"/>
+
+                    <!-- Phase 2: Prefrontal Cortex (Self-control) -->
+                    <path d="M 18 76 C 24 44, 52 24, 80 22 L 72 68 C 52 72, 34 86, 28 106 C 18 98, 16 88, 18 76 Z" fill="var(--chart-orange-soft)" stroke="var(--chart-orange)" stroke-width="2"/>
+
+                    <!-- Phase 1: IFG + Precuneus + Ventral Striatum (Reward seeking) -->
+                    <ellipse cx="58" cy="108" rx="14" ry="11" fill="var(--chart-blue-soft)" stroke="var(--chart-blue)" stroke-width="2"/>
+                    <ellipse cx="168" cy="68" rx="17" ry="13" fill="var(--chart-blue-soft)" stroke="var(--chart-blue)" stroke-width="2"/>
+                    <circle cx="94" cy="122" r="9" fill="var(--chart-blue)" opacity="0.85"/>
+
+                    <!-- Phase 3: Dorsal Striatum / Caudate (Decision making / Habit) -->
+                    <path d="M 88 102 C 102 86, 132 88, 142 104 C 130 112, 104 114, 92 110 Z" fill="var(--chart-red-soft)" stroke="var(--chart-red)" stroke-width="2"/>
+
+                    <!-- Pathway arcs -->
+                    <path d="M 94 122 Q 66 96 46 58" fill="none" stroke="var(--chart-blue)" stroke-width="1.6" stroke-dasharray="4,3"/>
+                    <path d="M 94 122 Q 114 106 120 98" fill="none" stroke="var(--chart-red)" stroke-width="1.8"/>
+                  </g>
+
+                  <!-- Callout Boxes around Brain -->
+                  <!-- Phase 2 (Left Top) -->
+                  <rect x="16" y="66" width="222" height="72" rx="10" fill="var(--bg-elevated)" stroke="var(--chart-orange)" stroke-width="1.5"/>
+                  <text x="28" y="85" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-orange)">2. ÖNKONTROLL (GÁTLÁS)</text>
+                  <text x="28" y="102" font-size="10.5" class="svg-label">Prefrontális kéreg</text>
+                  <text x="28" y="118" font-size="9.8" class="svg-sublabel">Megzavart gátlási kontroll és gyengébb</text>
+                  <text x="28" y="131" font-size="9.8" class="svg-sublabel">prefrontális hálózati kapcsolódás</text>
+                  <line x1="238" y1="102" x2="296" y2="112" stroke="var(--chart-orange)" stroke-width="1.5"/>
+
+                  <!-- Phase 1 (Left Bottom) -->
+                  <rect x="16" y="152" width="222" height="78" rx="10" fill="var(--bg-elevated)" stroke="var(--chart-blue)" stroke-width="1.5"/>
+                  <text x="28" y="171" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-blue)">1. JUTALOMKERESÉS (INGER)</text>
+                  <text x="28" y="188" font-size="10.5" class="svg-label">IFG, precuneus, ventrális sztriátum</text>
+                  <text x="28" y="204" font-size="9.8" class="svg-sublabel">Fokozott ingerreaktivitás értesítésekre</text>
+                  <text x="28" y="217" font-size="9.8" class="svg-sublabel">és tanult digitális jelzőingerekre</text>
+                  <line x1="238" y1="184" x2="322" y2="170" stroke="var(--chart-blue)" stroke-width="1.5"/>
+
+                  <!-- Phase 3 (Right Top) -->
+                  <rect x="520" y="66" width="224" height="72" rx="10" fill="var(--bg-elevated)" stroke="var(--chart-red)" stroke-width="1.5"/>
+                  <text x="532" y="85" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-red)">3. DÖNTÉSHOZATAL (SZOKÁS)</text>
+                  <text x="532" y="102" font-size="10.5" class="svg-label">Dorzális sztriátum (bal caudatus)</text>
+                  <text x="532" y="118" font-size="9.8" class="svg-sublabel">Szokásalapú, automatizált válaszok</text>
+                  <text x="532" y="131" font-size="9.8" class="svg-sublabel">hiperaktivációja klinikai esetekben</text>
+                  <line x1="520" y1="108" x2="412" y2="156" stroke="var(--chart-red)" stroke-width="1.5"/>
+
+                  <!-- Dopamine Scale Mini Box (Right Bottom) -->
+                  <rect x="520" y="152" width="224" height="78" rx="10" fill="var(--bg-elevated)" stroke="var(--border-color)"/>
+                  <text x="532" y="170" font-size="10.5" class="svg-label">Sztriatális dopamin-növekedés (PET)</text>
+                  <text x="532" y="188" font-size="9.8" class="svg-sublabel">Meditáció</text>
+                  <rect x="612" y="180" width="22" height="9" rx="2" fill="var(--chart-green)"/>
+                  <text x="640" y="188" font-size="9.8" class="svg-val">~65%</text>
+                  <text x="532" y="204" font-size="9.8" class="svg-sublabel">Videójáték</text>
+                  <rect x="612" y="196" width="32" height="9" rx="2" fill="var(--chart-blue)"/>
+                  <text x="650" y="204" font-size="9.8" class="svg-val">~100%</text>
+                  <text x="532" y="220" font-size="9.8" class="svg-sublabel">Metamfetamin</text>
+                  <rect x="612" y="212" width="82" height="9" rx="2" fill="var(--chart-red)"/>
+                  <text x="699" y="220" font-size="9.8" class="svg-val">&gt;1000%</text>
+
+                  <!-- Divider -->
+                  <line x1="16" y1="256" x2="744" y2="256" stroke="var(--border-color)" stroke-width="1"/>
+
+                  <!-- Panel B: Dopamine RPE -->
+                  <text x="16" y="279" font-size="14" class="svg-title">B. Hogyan jelez a dopamin valójában? Jutalom-előrejelzési hiba (RPE)</text>
+                  <text x="16" y="297" font-size="11" class="svg-subtitle">A dopaminneuronok nem „örömet tárolnak”, hanem a várt és kapott jutalom közötti eltérést kódolják</text>
+
+                  <!-- Plot 1: Unexpected Reward -->
+                  <rect x="16" y="310" width="232" height="145" rx="10" fill="var(--bg-elevated)" stroke="var(--border-color)"/>
+                  <text x="132" y="330" text-anchor="middle" font-size="11.5" class="svg-label">1. Váratlan jutalom</text>
+                  <line x1="34" y1="395" x2="230" y2="395" stroke="var(--chart-grid)" stroke-width="1.2" stroke-dasharray="3,3"/>
+                  <path d="M 34 395 L 122 395 L 130 344 L 138 395 L 230 395" fill="none" stroke="var(--chart-blue)" stroke-width="2.5" stroke-linejoin="round"/>
+                  <circle cx="130" cy="395" r="3.5" fill="var(--chart-blue)"/>
+                  <text x="130" y="413" text-anchor="middle" font-size="10" class="svg-val">Jutalom</text>
+                  <text x="132" y="438" text-anchor="middle" font-size="9.8" class="svg-sublabel">Pozitív hiba → erős tüzelési tüske</text>
+
+                  <!-- Plot 2: Learned Cue -->
+                  <rect x="264" y="310" width="232" height="145" rx="10" fill="var(--bg-elevated)" stroke="var(--border-color)"/>
+                  <text x="380" y="330" text-anchor="middle" font-size="11.5" class="svg-label">2. Megtanult inger (pl. értesítés)</text>
+                  <line x1="282" y1="395" x2="478" y2="395" stroke="var(--chart-grid)" stroke-width="1.2" stroke-dasharray="3,3"/>
+                  <path d="M 282 395 L 330 395 L 338 346 L 346 395 L 424 395 L 478 395" fill="none" stroke="var(--chart-orange)" stroke-width="2.5" stroke-linejoin="round"/>
+                  <circle cx="338" cy="395" r="3.5" fill="var(--chart-orange)"/>
+                  <circle cx="424" cy="395" r="3.5" fill="var(--chart-gray)"/>
+                  <text x="338" y="413" text-anchor="middle" font-size="10" class="svg-val">Jelzőinger</text>
+                  <text x="424" y="413" text-anchor="middle" font-size="10" class="svg-sublabel">Várt jutalom</text>
+                  <text x="380" y="438" text-anchor="middle" font-size="9.8" class="svg-sublabel">A jel az ingerre tolódik, jutalomnál lapos</text>
+
+                  <!-- Plot 3: Expected Reward Missing -->
+                  <rect x="512" y="310" width="232" height="145" rx="10" fill="var(--bg-elevated)" stroke="var(--border-color)"/>
+                  <text x="628" y="330" text-anchor="middle" font-size="11.5" class="svg-label">3. Elmaradó várt jutalom</text>
+                  <line x1="530" y1="395" x2="726" y2="395" stroke="var(--chart-grid)" stroke-width="1.2" stroke-dasharray="3,3"/>
+                  <path d="M 530 395 L 574 395 L 582 356 L 590 395 L 656 395 L 668 420 L 682 395 L 726 395" fill="none" stroke="var(--chart-red)" stroke-width="2.5" stroke-linejoin="round"/>
+                  <circle cx="582" cy="395" r="3.5" fill="var(--chart-orange)"/>
+                  <circle cx="668" cy="395" r="3.5" fill="var(--chart-red)"/>
+                  <text x="582" y="413" text-anchor="middle" font-size="10" class="svg-sublabel">Inger</text>
+                  <text x="668" y="432" text-anchor="middle" font-size="10" class="svg-val">Nincs jutalom</text>
+                  <text x="628" y="446" text-anchor="middle" font-size="9.8" class="svg-sublabel">Alapvonal alá esik (újraellenőrzési késztetés)</text>
+                </svg>
+              </div>
+              <figcaption class="figure-footer">
+                <span class="figure-caption">2. ábra: A viselkedési függőségek fázisspecifikus fronto-sztriatális eltérései és a dopamin előrejelzési hibajele (RPE).</span>
+                <span class="zoom-badge">Nagyítás</span>
+              </figcaption>
+            </figure>
+
+            <p>Kevés technológiai tévhit torzítja annyira az idegtudományt, mint a „digitális kokain” és a „dopaminböjt” története. Wolfram Schultz klasszikus mérései szerint a középagyi dopaminneuronok nem egyszerű „örömmolekulaként” működnek, hanem <strong>jutalom-előrejelzési hibát (RPE)</strong> jeleznek: a várt és a ténylegesen beérkező jutalom eltérését. Robinson és Berridge munkái azt is tisztázták, hogy a dopamin a motivációs <em>akarást</em> (<em>wanting</em>) hajtja, nem a tényleges <em>kedvelést</em> (<em>liking</em>). Az agy folyamatosan termel dopamint, így egy telefonmentes nap nem „tölti újra” a tartalékokat — valódi dopaminhiány neurodegeneratív betegségekben (például Parkinson-kórban) alakul ki. Maga a „dopaminböjt” kifejezés is (Cameron Sepah, 2019) eredetileg csupán a kognitív-viselkedésterápiás ingerkontroll fülbemászó elnevezése volt.</p>
+
+            <p>A neurokémiai lépték is alapvetően eltér a kábítószerekétől. Koepp és munkatársai (1998, <em>Nature</em>) PET-vizsgálatában a videójáték nagyjából <strong>100%-kal</strong> növelte a sztriatális dopamin-felszabadulást — ez a természetes jutalmak tartományába esik, nem sokkal a meditáció (65%) fölé —, míg a metamfetamin <strong>1000% fölötti</strong> farmakológiai kiugrást vált ki. A digitális felületek tehát nem vegyi narkotikumként hatnak, hanem az agy ingerhez kötött, előrejelzési hibán alapuló tanulási rendszerét kondicionálják.</p>
+
+            <h3>Mit mutatnak az fMRI metaanalízisek és az ABCD-vizsgálat?</h3>
+            <p>A klinikailag igazolt viselkedési függőségeknél (főként videójáték- és szerencsejáték-zavarnál) az agyi képalkotó metaanalízisek reprodukálható eltéréseket találnak. Egy <strong>50 vizsgálatot és 906 résztvevőt</strong> összesítő koordináta-alapú fMRI metaanalízis kimutatta, hogy nincs egyetlen univerzális „függőségközpont”: a <span class="glossary-term" tabindex="0" data-term="fronto-sztriatalis">fronto-sztriatális hálózatok</span> fázisspecifikusan módosulnak (a jutalomkeresésnél fokozott ingerreaktivitás, az önkontrollnál rendellenes prefrontális gátlás, a döntéshozatalnál pedig a szokásválaszokért felelős bal <em>nucleus caudatus</em> hiperaktivációja látszik). A mindennapi okostelefon- és rövidvideó-használat képalkotó szakirodalma azonban még előzetes, keresztmetszeti és összességében nem bizonyító erejű.</p>
+
+            <p>A fejlődő agyra gyakorolt tartós hatásokról a legmegbízhatóbb adatokat az amerikai <span class="glossary-term" tabindex="0" data-term="abcd">ABCD-vizsgálat</span> adja, amely közel 11 878 gyermeket követ kétévenkénti MRI-vel. Egy 2025-ös, <strong>4 557 serdülőt</strong> három éven át követő elemzés ugyan statisztikailag kimutatott enyhe összefüggéseket a képernyőhasználat, az agytérfogat és a belső hálózati kapcsolódás között, ám a standardizált hatásméretek elenyészőek voltak (internalizáló tünetek β = 0,030, stressz β = 0,026 — messze a 0,10-es „kis hatás” küszöb alatt; a mediációs utak β = 0,002 és −0,003). Hasonlóképp Miller és munkatársai (2023) <strong>7 375 gyermeket</strong> vizsgáló előregisztrált tanulmánya két év alatt nem talált érdemi hatást a funkcionális agyszerveződésre vagy idegi érésre. Ez pontosan egybevág Marek és munkatársai (2022, <em>Nature</em>) mérföldkő-tanulmányával: a megismételhető agy–viselkedés összefüggésekhez több ezer résztvevő kell, a valós medián hatásméret pedig |r| = 0,01 körül mozog, így a 20–50 fős MRI-vizsgálatokra épülő „agyátkábelezős” főcímeket erős forráskritikával kell kezelni.</p>
+
+            <div class="citations-box">
+              <h3 class="citations-title">Tudományos hivatkozások</h3>
+              <div class="citation-pills">
+                <a class="citation-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11974436/" target="_blank" rel="noopener noreferrer">ALE fMRI metaanalízis (50 vizsgálat, 906 fő) <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12206032/" target="_blank" rel="noopener noreferrer">ABCD longitudinális elemzés (2025, N = 4 557) <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://pubmed.ncbi.nlm.nih.gov/35296861/" target="_blank" rel="noopener noreferrer">Marek et al. (2022) — Nature <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://abcdstudy.org/wp-content/uploads/2023/02/Screen-Time-ENGLISH.pdf" target="_blank" rel="noopener noreferrer">ABCD Study összefoglaló <span class="citation-ext" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== CHAPTER 3 ==================== -->
+          <article id="topic-3" class="topic-section" data-chapter-index="2" data-short-title="3. Figyelem, rövid videók és mentális egészség">
+            <span class="chapter-eyebrow">3. fejezet</span>
+            <h2>Az aranyhal-mítosz, a rövid videók és a mentális egészség</h2>
+
+            <div class="takeaway-box">
+              <span class="takeaway-label">Kulcsgondolat</span>
+              <p>A „8 másodperces figyelem” kitalált adat, de a képernyőváltás üteme valóban 47 másodpercre rövidült; a legerősebb negatív összefüggések a rövid videóknál (TikTok/Reels) láthatók, míg a mentális hatások erősen egyénfüggők és főként az alváskiszorításon át hatnak.</p>
+            </div>
+
+            <figure class="figure-block" tabindex="0" role="button" aria-label="3. ábra nagyítása: Rövid videók, koragyermekkori nyelv és brain drain hatásméretek" data-lightbox-title="3. ábra — Metaanalitikus hatásméretek és kísérleti „brain drain” erdődiagram">
+              <div class="figure-stage">
+                <svg viewBox="0 0 760 610" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hatásméret-diagram a rövid videók és koragyermekkori média korrelációiról valamint az okostelefon brain drain kísérleti erdődiagramjáról">
+                  <!-- Panel A -->
+                  <text x="16" y="24" font-size="14" class="svg-title">A. Metaanalitikus korrelációk (Pearson-féle r) és a ±0,10 zajszint-sáv</text>
+                  <text x="16" y="42" font-size="11" class="svg-subtitle">Negatív érték = kedvezőtlenebb kimenetel; pozitív érték = kedvezőbb kimenetel</text>
+
+                  <!-- Legend A -->
+                  <circle cx="22" cy="58" r="4.5" fill="var(--chart-red)"/>
+                  <text x="32" y="62" font-size="10.2" class="svg-sublabel">Rövid videók (SFV)</text>
+                  <circle cx="145" cy="58" r="4.5" fill="var(--chart-orange)"/>
+                  <text x="155" y="62" font-size="10.2" class="svg-sublabel">Korai mennyiség</text>
+                  <circle cx="265" cy="58" r="4.5" fill="var(--chart-blue)"/>
+                  <text x="275" y="62" font-size="10.2" class="svg-sublabel">Korai minőség / későbbi kezdet</text>
+                  <circle cx="458" cy="58" r="4.5" fill="var(--bg-card)" stroke="var(--chart-gray)" stroke-width="1.8"/>
+                  <text x="468" y="62" font-size="10.2" class="svg-sublabel">Nem szignifikáns (n.sz.)</text>
+
+                  <!-- X-scale Panel A: x=255 (-0.50) to x=623 (+0.30) => 460px per 1.0 unit; 0 is at x=485 -->
+                  <!-- Noise Floor |r| < 0.10: x = 439 to 531 -->
+                  <rect x="439" y="74" width="92" height="278" fill="var(--chart-noise)"/>
+                  <line x1="439" y1="74" x2="439" y2="352" stroke="var(--chart-gray)" stroke-width="1" stroke-dasharray="3,3"/>
+                  <line x1="531" y1="74" x2="531" y2="352" stroke="var(--chart-gray)" stroke-width="1" stroke-dasharray="3,3"/>
+                  <line x1="485" y1="74" x2="485" y2="352" stroke="var(--brand-primary)" stroke-width="1.2" opacity="0.6"/>
+                  <text x="485" y="86" text-anchor="middle" font-size="9.2" class="svg-axis">Zajszint (|r| &lt; 0,10)</text>
+
+                  <!-- Lollipop Rows (12 rows, y starts at 104, step 21.5) -->
+                  <!-- 1. SFV & Gátló kontroll: -0.41 -> 485 - 188.6 = 296.4 -->
+                  <text x="246" y="108" text-anchor="end" font-size="10.8" class="svg-label">Rövid videók és gátló kontroll</text>
+                  <line x1="296.4" y1="104" x2="485" y2="104" stroke="var(--chart-red)" stroke-width="2.5"/>
+                  <circle cx="296.4" cy="104" r="5" fill="var(--chart-red)"/>
+                  <text x="640" y="108" font-size="10.8" class="svg-val">−0,41</text>
+
+                  <!-- 2. SFV & Figyelem: -0.38 -> 310.2 -->
+                  <text x="246" y="129" text-anchor="end" font-size="10.8" class="svg-label">Rövid videók és figyelem</text>
+                  <line x1="310.2" y1="125" x2="485" y2="125" stroke="var(--chart-red)" stroke-width="2.5"/>
+                  <circle cx="310.2" cy="125" r="5" fill="var(--chart-red)"/>
+                  <text x="640" y="129" font-size="10.8" class="svg-val">−0,38</text>
+
+                  <!-- 3. SFV & Összkogníció: -0.34 -> 328.6 -->
+                  <text x="246" y="150" text-anchor="end" font-size="10.8" class="svg-label">Rövid videók és összkogníció</text>
+                  <line x1="328.6" y1="146" x2="485" y2="146" stroke="var(--chart-red)" stroke-width="2.5"/>
+                  <circle cx="328.6" cy="146" r="5" fill="var(--chart-red)"/>
+                  <text x="640" y="150" font-size="10.8" class="svg-val">−0,34</text>
+
+                  <!-- 4. SFV & Stressz: -0.34 -> 328.6 -->
+                  <text x="246" y="171" text-anchor="end" font-size="10.8" class="svg-label">Rövid videók és stressz</text>
+                  <line x1="328.6" y1="167" x2="485" y2="167" stroke="var(--chart-red)" stroke-width="2.5"/>
+                  <circle cx="328.6" cy="167" r="5" fill="var(--chart-red)"/>
+                  <text x="640" y="171" font-size="10.8" class="svg-val">−0,34</text>
+
+                  <!-- 5. SFV & Szorongás: -0.33 -> 333.2 -->
+                  <text x="246" y="192" text-anchor="end" font-size="10.8" class="svg-label">Rövid videók és szorongás</text>
+                  <line x1="333.2" y1="188" x2="485" y2="188" stroke="var(--chart-red)" stroke-width="2.5"/>
+                  <circle cx="333.2" cy="188" r="5" fill="var(--chart-red)"/>
+                  <text x="640" y="192" font-size="10.8" class="svg-val">−0,33</text>
+
+                  <!-- 6. SFV & Mentális egészség: -0.21 -> 388.4 -->
+                  <text x="246" y="213" text-anchor="end" font-size="10.8" class="svg-label">Rövid videók és mentális egészség</text>
+                  <line x1="388.4" y1="209" x2="485" y2="209" stroke="var(--chart-red)" stroke-width="2.5"/>
+                  <circle cx="388.4" cy="209" r="5" fill="var(--chart-red)"/>
+                  <text x="640" y="213" font-size="10.8" class="svg-val">−0,21</text>
+
+                  <!-- 7. Háttértévé & nyelv: -0.19 -> 397.6 -->
+                  <text x="246" y="234" text-anchor="end" font-size="10.8" class="svg-label">Háttértévé és korai nyelvfejlődés</text>
+                  <line x1="397.6" y1="230" x2="485" y2="230" stroke="var(--chart-orange)" stroke-width="2.5"/>
+                  <circle cx="397.6" cy="230" r="5" fill="var(--chart-orange)"/>
+                  <text x="640" y="234" font-size="10.8" class="svg-val">−0,19</text>
+
+                  <!-- 8. Képernyőmennyiség & nyelv: -0.14 -> 420.6 -->
+                  <text x="246" y="255" text-anchor="end" font-size="10.8" class="svg-label">Képernyőmennyiség és nyelvfejlődés</text>
+                  <line x1="420.6" y1="251" x2="485" y2="251" stroke="var(--chart-orange)" stroke-width="2.5"/>
+                  <circle cx="420.6" cy="251" r="5" fill="var(--chart-orange)"/>
+                  <text x="640" y="255" font-size="10.8" class="svg-val">−0,14</text>
+
+                  <!-- 9. Rutinszerű SFV & szorongás: -0.02 n.sz. -> 475.8 -->
+                  <text x="246" y="276" text-anchor="end" font-size="10.8" class="svg-sublabel">Rutinszerű rövid videó és szorongás</text>
+                  <line x1="475.8" y1="272" x2="485" y2="272" stroke="var(--chart-gray)" stroke-width="2"/>
+                  <circle cx="475.8" cy="272" r="5" fill="var(--bg-card)" stroke="var(--chart-gray)" stroke-width="2"/>
+                  <text x="640" y="276" font-size="10.5" class="svg-sublabel">−0,02 n.sz.</text>
+
+                  <!-- 10. Oktató média & nyelv: +0.13 -> 544.8 -->
+                  <text x="246" y="297" text-anchor="end" font-size="10.8" class="svg-label">Oktató média és korai nyelvfejlődés</text>
+                  <line x1="485" y1="293" x2="544.8" y2="293" stroke="var(--chart-blue)" stroke-width="2.5"/>
+                  <circle cx="544.8" cy="293" r="5" fill="var(--chart-blue)"/>
+                  <text x="640" y="297" font-size="10.8" class="svg-val">+0,13</text>
+
+                  <!-- 11. Együttnézés & nyelv: +0.16 -> 558.6 -->
+                  <text x="246" y="318" text-anchor="end" font-size="10.8" class="svg-label">Gondozói együttnézés és nyelvfejlődés</text>
+                  <line x1="485" y1="314" x2="558.6" y2="314" stroke="var(--chart-blue)" stroke-width="2.5"/>
+                  <circle cx="558.6" cy="314" r="5" fill="var(--chart-blue)"/>
+                  <text x="640" y="318" font-size="10.8" class="svg-val">+0,16</text>
+
+                  <!-- 12. Későbbi kezdet & nyelv: +0.17 -> 563.2 -->
+                  <text x="246" y="339" text-anchor="end" font-size="10.8" class="svg-label">Későbbi életkori kezdet és nyelv</text>
+                  <line x1="485" y1="335" x2="563.2" y2="335" stroke="var(--chart-blue)" stroke-width="2.5"/>
+                  <circle cx="563.2" cy="335" r="5" fill="var(--chart-blue)"/>
+                  <text x="640" y="339" font-size="10.8" class="svg-val">+0,17</text>
+
+                  <!-- X axis Panel A -->
+                  <g font-size="9.8" class="svg-axis" text-anchor="middle">
+                    <text x="255" y="366">−0,50</text>
+                    <text x="347" y="366">−0,30</text>
+                    <text x="439" y="366">−0,10</text>
+                    <text x="485" y="366">0</text>
+                    <text x="531" y="366">+0,10</text>
+                    <text x="623" y="366">+0,30</text>
+                  </g>
+
+                  <!-- Divider -->
+                  <line x1="16" y1="382" x2="744" y2="382" stroke="var(--border-color)" stroke-width="1"/>
+
+                  <!-- Panel B: Brain Drain Forest Plot -->
+                  <text x="16" y="404" font-size="14" class="svg-title">B. Kísérleti okostelefon „brain drain” erdődiagram (Hedges-féle g, 95% CI)</text>
+                  <text x="16" y="421" font-size="11" class="svg-subtitle">A puszta telefonjelenlét kizárólag a munkamemóriát érinti szignifikánsan (22 kísérlet, 43 hatásméret)</text>
+
+                  <!-- X-scale Panel B: -0.60 at x=255, +0.80 at x=577 => 230px per 1.0 unit; 0 is at x=393 -->
+                  <g stroke="var(--chart-grid)" stroke-width="1" stroke-dasharray="3,3">
+                    <line x1="255" y1="434" x2="255" y2="578"/>
+                    <line x1="301" y1="434" x2="301" y2="578"/>
+                    <line x1="347" y1="434" x2="347" y2="578"/>
+                    <line x1="439" y1="434" x2="439" y2="578"/>
+                    <line x1="485" y1="434" x2="485" y2="578"/>
+                    <line x1="531" y1="434" x2="531" y2="578"/>
+                  </g>
+                  <line x1="393" y1="434" x2="393" y2="578" stroke="var(--brand-primary)" stroke-width="1.3" opacity="0.65"/>
+
+                  <!-- Forest rows: y = 448, 471, 494, 517, 540, 563 -->
+                  <!-- 1. Munkamemória: -0.23 [-0.36, -0.10] -> pt 340.1, ci 310.2 to 370 -->
+                  <text x="246" y="452" text-anchor="end" font-size="10.8" class="svg-label">Munkamemória</text>
+                  <line x1="310.2" y1="448" x2="370" y2="448" stroke="var(--chart-blue)" stroke-width="2.2"/>
+                  <line x1="310.2" y1="444" x2="310.2" y2="452" stroke="var(--chart-blue)" stroke-width="2"/>
+                  <line x1="370" y1="444" x2="370" y2="452" stroke="var(--chart-blue)" stroke-width="2"/>
+                  <circle cx="340.1" cy="448" r="5" fill="var(--chart-blue)"/>
+                  <text x="594" y="452" font-size="10.5" class="svg-val">−0,23 [−0,36; −0,10]</text>
+
+                  <!-- 2. Összesített hatás: -0.14 [-0.24, -0.03] -> pt 360.8, ci 337.8 to 386.1 -->
+                  <text x="246" y="475" text-anchor="end" font-size="10.8" class="svg-label">Összesített hatás</text>
+                  <line x1="337.8" y1="471" x2="386.1" y2="471" stroke="var(--chart-blue)" stroke-width="2.2"/>
+                  <line x1="337.8" y1="467" x2="337.8" y2="475" stroke="var(--chart-blue)" stroke-width="2"/>
+                  <line x1="386.1" y1="467" x2="386.1" y2="475" stroke="var(--chart-blue)" stroke-width="2"/>
+                  <circle cx="360.8" cy="471" r="5" fill="var(--chart-blue)"/>
+                  <text x="594" y="475" font-size="10.5" class="svg-val">−0,14 [−0,24; −0,03]</text>
+
+                  <!-- 3. Figyelem: -0.07 [-0.21, +0.06] n.s. -> pt 376.9, ci 344.7 to 406.8 -->
+                  <text x="246" y="498" text-anchor="end" font-size="10.8" class="svg-sublabel">Figyelem</text>
+                  <line x1="344.7" y1="494" x2="406.8" y2="494" stroke="var(--chart-gray)" stroke-width="1.8"/>
+                  <circle cx="376.9" cy="494" r="5" fill="var(--bg-card)" stroke="var(--chart-gray)" stroke-width="2"/>
+                  <text x="594" y="498" font-size="10.3" class="svg-sublabel">−0,07 [−0,21; +0,06] n.sz.</text>
+
+                  <!-- 4. Általános kogníció: +0.10 [-0.52, +0.72] n.s. -> pt 416, ci 273.4 to 558.6 -->
+                  <text x="246" y="521" text-anchor="end" font-size="10.8" class="svg-sublabel">Általános kogníció</text>
+                  <line x1="273.4" y1="517" x2="558.6" y2="517" stroke="var(--chart-gray)" stroke-width="1.8"/>
+                  <circle cx="416" cy="517" r="5" fill="var(--bg-card)" stroke="var(--chart-gray)" stroke-width="2"/>
+                  <text x="594" y="521" font-size="10.3" class="svg-sublabel">+0,10 [−0,52; +0,72] n.sz.</text>
+
+                  <!-- 5. Régió: Ázsia -0.39 [-0.57, -0.21] -> pt 303.3, ci 261.9 to 344.7 -->
+                  <text x="246" y="544" text-anchor="end" font-size="10.8" class="svg-label">Régió: Ázsia</text>
+                  <line x1="261.9" y1="540" x2="344.7" y2="540" stroke="var(--chart-blue)" stroke-width="2.2"/>
+                  <line x1="261.9" y1="536" x2="261.9" y2="544" stroke="var(--chart-blue)" stroke-width="2"/>
+                  <line x1="344.7" y1="536" x2="344.7" y2="544" stroke="var(--chart-blue)" stroke-width="2"/>
+                  <circle cx="303.3" cy="540" r="5" fill="var(--chart-blue)"/>
+                  <text x="594" y="544" font-size="10.5" class="svg-val">−0,39 [−0,57; −0,21]</text>
+
+                  <!-- 6. Régió: Észak-Amerika -0.03 [-0.15, +0.09] n.s. -> pt 386.1, ci 358.5 to 413.7 -->
+                  <text x="246" y="567" text-anchor="end" font-size="10.8" class="svg-sublabel">Régió: Észak-Amerika</text>
+                  <line x1="358.5" y1="563" x2="413.7" y2="563" stroke="var(--chart-gray)" stroke-width="1.8"/>
+                  <circle cx="386.1" cy="563" r="5" fill="var(--bg-card)" stroke="var(--chart-gray)" stroke-width="2"/>
+                  <text x="594" y="567" font-size="10.3" class="svg-sublabel">−0,03 [−0,15; +0,09] n.sz.</text>
+
+                  <!-- X axis Panel B -->
+                  <g font-size="9.8" class="svg-axis" text-anchor="middle">
+                    <text x="255" y="595">−0,60</text>
+                    <text x="301" y="595">−0,40</text>
+                    <text x="347" y="595">−0,20</text>
+                    <text x="393" y="595">0</text>
+                    <text x="439" y="595">+0,20</text>
+                    <text x="485" y="595">+0,40</text>
+                    <text x="531" y="595">+0,60</text>
+                  </g>
+                </svg>
+              </div>
+              <figcaption class="figure-footer">
+                <span class="figure-caption">3. ábra: A legerősebb negatív <span class="glossary-term" tabindex="0" data-term="hatasmeret">hatásméretek</span> a rövid videóknál látszanak, míg a rutinszerű használat és a puszta telefonjelenlét hatása jóval korlátozottabb.</span>
+                <span class="zoom-badge">Nagyítás</span>
+              </figcaption>
+            </figure>
+
+            <p>Az egyik leggyakrabban ismételt technológiai tévhit szerint az emberi figyelem 12 másodpercről 8 másodpercre zsugorodott — rövidebbre, mint az aranyhal állítólagos 9 másodperce. A BBC <em>More or Less</em> és a <em>Wall Street Journal</em> tényellenőrzése egy 2015-ös Microsoft Canada fogyasztói jelentésen át egy megszűnt adatgyűjtő oldalig (<em>Statistic Brain</em>) vezette vissza az állítást, amelynek hivatkozott forrásaiban semmilyen vizsgálat nem létezik. Az aranyhalak valójában hetekig vagy hónapokig megjegyeznek tanult feladatokat, és a kognitív pszichológia sem ismer egyetlen univerzális „figyelemidőt”.</p>
+
+            <p>A mítosz cáfolata ugyanakkor nem jelenti azt, hogy a figyelmi szokásaink ne változtak volna meg. <strong>Gloria Mark</strong> (UC Irvine) két évtizedes, objektív számítógépes naplózásra épülő mérései szerint az egyetlen képernyőn eltöltött önkéntes figyelemidő átlaga <strong>2004-ben ~2,5 perc</strong> volt, <strong>2012-ben 75 másodperc</strong>, újabban pedig <strong>47 másodpercre</strong> (medián 40 másodpercre) rövidült. Ez azonban nem biológiai agysorvadás, hanem a töredezett munkakörnyezet által betanított önmegszakítási szokás.</p>
+
+            <h3>Rövid videók, multitasking és a telefonjelenlét („brain drain”)</h3>
+            <p>A legmarkánsabb kognitív jel a <strong>rövid videóknál</strong> (TikTok, Reels, Shorts) mutatkozik meg. Nguyen és munkatársai (2025, <em>Psychological Bulletin</em>) <strong>71 vizsgálat 98 299 résztvevőjének</strong> adatait összegezve mérsékelt negatív összefüggést találtak az intenzív használat és az összkogníció (r = −0,34), legerősebben pedig a <strong>gátló kontroll (r = −0,41)</strong> és a <strong>figyelem (r = −0,38)</strong> között; gyengébb kapcsolat mutatkozott a mentális egészséggel (r = −0,21; stressz r = −0,34, szorongás r = −0,33). Két fontos megszorítás azonban kötelező: az alapvizsgálatok többsége <span class="glossary-term" tabindex="0" data-term="longitudinalis">keresztmetszeti</span> (így a fordított okság nem kizárt), és Tang és munkatársai (<em>JMIR</em>) metaanalízise szerint a negatív mentális hatásokat a <strong>kényszeres</strong> használat hajtja, míg a <strong>rutinszerű</strong> rövidvideó-nézés nem függ össze a szorongással (r = −0,02).</p>
+
+            <p>A <strong>média-multitasking</strong> területén a laboratóriumi végrehajtó funkció teszteken a hatás metaanalitikus korrekció után eltűnik, míg az önbevallásos hétköznapi figyelemelkalandozással kis, állandó összefüggés látszik (z = 0,16–0,22). A sokat idézett <strong>„brain drain”</strong> jelenségről (a kikapcsolt telefon puszta közelsége az asztalon) két nagy metaanalízis (56, illetve 22 vizsgálat) igazolta, hogy a hatás szűkebb a korábban hittnél: kizárólag a <strong>munkamemóriánál</strong> szignifikáns (Hedges-féle <strong>g = −0,23</strong>), míg a figyelemnél (g = −0,07) és az általános kogníciónál (g = +0,10) statisztikailag nem különbözik nullától.</p>
+
+            <h3>A mentális egészség körüli tudományos vita és az alváskiszorítás</h3>
+            <p>A fiatalok mentális egészségéről szóló vitában azért ütköznek látszólag élesen a szakértői álláspontok, mert az átlagos populációs korrelációk kicsik és erősen egyénfüggők, miközben célzott kísérletek valós oksági mechanizmusokat is feltárnak. Valkenburg és munkatársai (2022) 25 áttekintést összegző elemzése gyenge vagy következetlen összefüggéseket jelzett, egyénen belüli méréseik pedig megdöntötték az egységes ártalmasság feltételezését a fiatalok <strong>80%-ánál</strong> (passzív böngészés után 46% boldogabb volt, 44% változatlan, és csak 10% érezte magát rosszabbul). Ezzel szemben Braghieri, Levy és Makarin (2022, <em>American Economic Review</em>) a Facebook amerikai egyetemeken való fokozatos bevezetését elemezve okságilag +7% súlyos depresszió- és +20% szorongás-növekedést mutatott ki (főként kedvezőtlen társas összehasonlítás miatt), Castelo és munkatársai (2025, <em>PNAS Nexus</em>, n ≈ 467) pedig kéthetes mobilnet-blokkolással okságilag javították a tartós figyelmet, a jóllétet és az éjszakai alvást. Minden szisztematikus áttekintésben az <strong>alváskiszorítás</strong> a legkonzisztensebb biológiai közvetítő út.</p>
+
+            <div class="citations-box">
+              <h3 class="citations-title">Tudományos hivatkozások</h3>
+              <div class="citation-pills">
+                <a class="citation-link" href="https://pubmed.ncbi.nlm.nih.gov/41231585/" target="_blank" rel="noopener noreferrer">Nguyen et al. (2025) — Psychological Bulletin <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://www.aeaweb.org/articles?id=10.1257/aer.20211218" target="_blank" rel="noopener noreferrer">Braghieri et al. (2022) — AER <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017" target="_blank" rel="noopener noreferrer">Castelo et al. (2025) — PNAS Nexus <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525686/" target="_blank" rel="noopener noreferrer">„Brain drain” metaanalízis (PMC) <span class="citation-ext" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== CHAPTER 4 ==================== -->
+          <article id="topic-4" class="topic-section" data-chapter-index="3" data-short-title="4. Társas kapcsolatok, „phubbing” és algoritmusok">
+            <span class="chapter-eyebrow">4. fejezet</span>
+            <h2>Társas viselkedés, „phubbing” és a hírfolyam-algoritmusok</h2>
+
+            <div class="takeaway-box">
+              <span class="takeaway-label">Kulcsgondolat</span>
+              <p>A jelenlévő társ figyelmen kívül hagyása a telefon miatt (<span class="glossary-term" tabindex="0" data-term="phubbing">phubbing</span>) kimutathatóan rontja a kapcsolati elégedettséget; ugyanakkor a közösségi média sok fiatalnak valós támogatást is ad, a rangsoroló algoritmusok pedig inkább a tartalomkínálatot torzítják, mintsem rövid távon átprogramoznák a nézeteket.</p>
+            </div>
+
+            <figure class="figure-block" tabindex="0" role="button" aria-label="4. ábra nagyítása: A phubbing pszichológiai mechanizmusa és a társas egyensúly" data-lightbox-title="4. ábra — A „phubbing” pszichológiai mechanizmusa és a társas kiszorítás–támogatás egyensúlya">
+              <div class="figure-stage">
+                <svg viewBox="0 0 760 455" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Folyamatábra a phubbing pszichológiai hatásmechanizmusáról, az enyhítő tényezőkről és a társas támogatás versus kiszorítás egyensúlyáról">
+                  <text x="16" y="24" font-size="14" class="svg-title">A. A „phubbing” pszichológiai hatásmechanizmusa és enyhítő tényezői</text>
+                  <text x="16" y="42" font-size="11" class="svg-subtitle">52 vizsgálat (19 698 fő) metaanalízise és 100 beszélgetés természetes megfigyelése alapján</text>
+
+                  <!-- 4 Step Flowchart -->
+                  <!-- Step 1 -->
+                  <rect x="16" y="60" width="166" height="82" rx="10" fill="var(--bg-elevated)" stroke="var(--chart-orange)" stroke-width="1.5"/>
+                  <text x="99" y="80" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-orange)">1. MEGSZAKÍTÁS</text>
+                  <text x="99" y="99" text-anchor="middle" font-size="10.5" class="svg-label">Telefonra pillantás</text>
+                  <text x="99" y="115" text-anchor="middle" font-size="9.5" class="svg-sublabel">A beszélgetések 62%-ában</text>
+                  <text x="99" y="129" text-anchor="middle" font-size="9.5" class="svg-sublabel">(átl. 3,16× / 10 perc)</text>
+
+                  <!-- Arrow 1->2 -->
+                  <path d="M 184 101 L 200 101" stroke="var(--text-muted)" stroke-width="1.8"/>
+                  <polygon points="200,97 207,101 200,105" fill="var(--text-muted)"/>
+
+                  <!-- Step 2 -->
+                  <rect x="209" y="60" width="166" height="82" rx="10" fill="var(--bg-elevated)" stroke="var(--border-color)" stroke-width="1.5"/>
+                  <text x="292" y="80" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--text-muted)">2. SZINKRONVESZTÉS</text>
+                  <text x="292" y="99" text-anchor="middle" font-size="10.5" class="svg-label">Tekintetelfordítás</text>
+                  <text x="292" y="115" text-anchor="middle" font-size="9.5" class="svg-sublabel">A nonverbális összhang</text>
+                  <text x="292" y="129" text-anchor="middle" font-size="9.5" class="svg-sublabel">és figyelem megtörése</text>
+
+                  <!-- Arrow 2->3 -->
+                  <path d="M 377 101 L 393 101" stroke="var(--text-muted)" stroke-width="1.8"/>
+                  <polygon points="393,97 400,101 393,105" fill="var(--text-muted)"/>
+
+                  <!-- Step 3 -->
+                  <rect x="402" y="60" width="166" height="82" rx="10" fill="var(--bg-elevated)" stroke="var(--chart-red)" stroke-width="1.5"/>
+                  <text x="485" y="80" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-red)">3. BELSŐ ÉLMÉNY</text>
+                  <text x="485" y="99" text-anchor="middle" font-size="10.5" class="svg-label">Észlelt kiközösítés</text>
+                  <text x="485" y="115" text-anchor="middle" font-size="9.5" class="svg-sublabel">Csökkenő válaszkészség,</text>
+                  <text x="485" y="129" text-anchor="middle" font-size="9.5" class="svg-sublabel">valahová tartozás sérülése</text>
+
+                  <!-- Arrow 3->4 -->
+                  <path d="M 570 101 L 586 101" stroke="var(--chart-red)" stroke-width="1.8"/>
+                  <polygon points="586,97 593,101 586,105" fill="var(--chart-red)"/>
+
+                  <!-- Step 4 -->
+                  <rect x="595" y="60" width="149" height="82" rx="10" fill="var(--chart-red-soft)" stroke="var(--chart-red)" stroke-width="1.5"/>
+                  <text x="669" y="80" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-red)">4. KAPCSOLATI ÁR</text>
+                  <text x="669" y="99" text-anchor="middle" font-size="10.5" class="svg-label">Elégedettség csökken</text>
+                  <text x="669" y="115" text-anchor="middle" font-size="9.5" class="svg-sublabel">Több konfliktus, kisebb</text>
+                  <text x="669" y="129" text-anchor="middle" font-size="9.5" class="svg-sublabel">érzelmi közelség</text>
+
+                  <!-- Mitigation Banner -->
+                  <rect x="120" y="164" width="520" height="44" rx="10" fill="var(--chart-green-soft)" stroke="var(--chart-green)" stroke-width="1.5"/>
+                  <text x="380" y="182" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-green)">ENYHÍTŐ TÉNYEZŐK (CSÖKKENTIK A KIKÖZÖSÍTÉS ÉRZÉSÉT)</text>
+                  <text x="380" y="199" text-anchor="middle" font-size="10.2" class="svg-label">Fontos ok rövid közlése  •  Szemkontaktus tartása  •  Közös képernyőhasználat</text>
+                  <path d="M 485 164 L 485 148" stroke="var(--chart-green)" stroke-width="1.8" stroke-dasharray="3,2"/>
+                  <polygon points="481,150 485,143 489,150" fill="var(--chart-green)"/>
+
+                  <!-- Divider -->
+                  <line x1="16" y1="226" x2="744" y2="226" stroke="var(--border-color)" stroke-width="1"/>
+
+                  <!-- Panel B: Social Support vs Displacement -->
+                  <text x="16" y="249" font-size="14" class="svg-title">B. Társas támogatás vs. kiszorítás: a közösségi média kettős természete</text>
+
+                  <!-- Left Card: Social Augmentation -->
+                  <rect x="16" y="264" width="356" height="176" rx="12" fill="var(--bg-elevated)" stroke="var(--chart-blue)" stroke-width="1.4"/>
+                  <text x="32" y="286" font-size="11.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-blue)">Társas támogatás (U.S. Surgeon General, serdülők)</text>
+
+                  <text x="32" y="311" font-size="10.2" class="svg-label">Kapcsolódás barátok életéhez</text>
+                  <rect x="206" y="301" width="120" height="12" rx="3" fill="var(--chart-grid)"/>
+                  <rect x="206" y="301" width="96" height="12" rx="3" fill="var(--chart-blue)"/>
+                  <text x="334" y="311" font-size="10.5" class="svg-val">80%</text>
+
+                  <text x="32" y="340" font-size="10.2" class="svg-label">Kreatív önkifejezési tér</text>
+                  <rect x="206" y="330" width="120" height="12" rx="3" fill="var(--chart-grid)"/>
+                  <rect x="206" y="330" width="85.2" height="12" rx="3" fill="var(--chart-blue)"/>
+                  <text x="334" y="340" font-size="10.5" class="svg-val">71%</text>
+
+                  <text x="32" y="369" font-size="10.2" class="svg-label">Támogatás nehéz időszakban</text>
+                  <rect x="206" y="359" width="120" height="12" rx="3" fill="var(--chart-grid)"/>
+                  <rect x="206" y="359" width="80.4" height="12" rx="3" fill="var(--chart-blue)"/>
+                  <text x="334" y="369" font-size="10.5" class="svg-val">67%</text>
+
+                  <text x="32" y="398" font-size="10.2" class="svg-label">Elfogadás érzése online</text>
+                  <rect x="206" y="388" width="120" height="12" rx="3" fill="var(--chart-grid)"/>
+                  <rect x="206" y="388" width="69.6" height="12" rx="3" fill="var(--chart-blue)"/>
+                  <text x="334" y="398" font-size="10.5" class="svg-val">58%</text>
+
+                  <text x="32" y="426" font-size="9.6" class="svg-sublabel">Offline programok szervezése és támogatás marginalizált fiataloknak.</text>
+
+                  <!-- Right Card: Social Risks & Algorithms -->
+                  <rect x="388" y="264" width="356" height="176" rx="12" fill="var(--bg-elevated)" stroke="var(--chart-orange)" stroke-width="1.4"/>
+                  <text x="404" y="286" font-size="11.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-orange)">Kockázatok és algoritmikus kínálattorzítás</text>
+
+                  <circle cx="412" cy="312" r="4" fill="var(--chart-red)"/>
+                  <text x="424" y="316" font-size="10.5" class="svg-label">Kényszeres használat és cyberbullying</text>
+                  <text x="424" y="331" font-size="9.6" class="svg-sublabel">Minden plusz képernyőórával nő a zaklatás kockázata (ABCD).</text>
+
+                  <circle cx="412" cy="356" r="4" fill="var(--chart-orange)"/>
+                  <text x="424" y="360" font-size="10.5" class="svg-label">Hirtelen teljes megvonás csapdája</text>
+                  <text x="424" y="375" font-size="9.6" class="svg-sublabel">Elszigetelt fiataloknál fokozhatja a magányt.</text>
+
+                  <circle cx="412" cy="400" r="4" fill="var(--chart-blue)"/>
+                  <text x="424" y="404" font-size="10.5" class="svg-label">Algoritmusok: kínálatformáló szelekció</text>
+                  <text x="424" y="419" font-size="9.6" class="svg-sublabel">A felháborodást keltő tartalomkínálatot jutalmazzák.</text>
+                </svg>
+              </div>
+              <figcaption class="figure-footer">
+                <span class="figure-caption">4. ábra: A phubbing az észlelt kiközösítésen keresztül sérti a kapcsolatokat, míg az online közösségek egyszerre nyújtanak támogatást és hordoznak kockázatokat.</span>
+                <span class="zoom-badge">Nagyítás</span>
+              </figcaption>
+            </figure>
+
+            <p>Míg a képernyőidő és a magány általános kapcsolatáról még vitatkoznak a kutatók, a <strong>technoferencia</strong> — különösen a <strong>phubbing</strong> (a jelenlévő beszélgetőtárs figyelmen kívül hagyása a telefon miatt) — következményei meglepően egybehangzóak. Egy <strong>52 vizsgálatot és 19 698 résztvevőt</strong> összegző metaanalízis igazolta, hogy a partner-phubbing csökkenti a párkapcsolati elégedettséget, az intimitást és az észlelt válaszkészséget, miközben növeli a konfliktusokat és a féltékenységet (legerősebb előzménye a problémás médiahasználat, r<sub>Z</sub> = 0,492). Száz kétszemélyes beszélgetés természetes megfigyelésekor az interakciók <strong>62%-ában</strong> fordult elő phubbing, átlagosan 3,16 megszakítással tíz percenként.</p>
+
+            <p>A mechanizmuskutatások feltárták, hogy nem elsősorban a telefonhasználati szabályokon való vita árt, hanem az <strong>észlelt kiközösítés</strong> és a tekintetelfordítás miatti szinkronvesztés. Kísérletek viszont azt is bizonyítják, hogy a kár nagy része egyszerűen enyhíthető: ha röviden megindokoljuk a telefonra pillantás fontos okát (például családi ügy), fenntartjuk a szemkontaktust, vagy közösen nézzük a képernyőt, az elutasítottság érzése jelentősen csökken.</p>
+
+            <h3>Társas kiszorítás vagy társas támogatás?</h3>
+            <p>Hall és Liu (2022) áttekintése óva int attól, hogy a populációs trendeket automatikusan egyéni kiszorításként értelmezzük: a digitális média a hétköznapokban gyakran passzív, magányos tevékenységeket (például tévézést) vált ki, miközben sokszor a személyes találkozások szervezését segíti. Az amerikai Surgeon General jelentése szerint a serdülők többsége úgy érzi, hogy a közösségi média segít kapcsolódni barátai életéhez (80%), kreatív teret ad (71%), támogatást nyújt nehéz időszakokban (67%) és növeli az elfogadás érzését (58%). Marginalizált fiatalok számára ezek az online terek sokszor pótolhatatlan megtartó közeget jelentenek — ezért az abrupt teljes eltiltás elszigetelt csoportoknál ronthatja a jóllétet.</p>
+
+            <h3>Mit tesznek valójában a hírfolyam-algoritmusok?</h3>
+            <p>Az élő platformokon végzett terepkísérletek fontos különbséget tesznek a tartalomkitettség, a rövid távú meggyőzés és az információs kínálat között. Guess és munkatársai (2023, <em>Science</em>) a Meta együttműködésével több tízezer amerikai Facebook- és Instagram-felhasználót három hónapra időrendi hírfolyamra állítottak át a 2020-as választás alatt. A platformon töltött idő látványosan csökkent (a felhasználók egy része a Redditre +52%-kal és a YouTube-ra +21%-kal átvándorolt), kevesebb volt a sértő tartalom, de paradox módon több politikai és megbízhatatlan bejegyzés jelent meg — a politikai polarizáció és az alapattitűdök viszont statisztikailag nem változtak.</p>
+
+            <p>Ezt a nulla eredményt két lényeges fenntartás árnyalja. Egyrészt független kutatók feltárták, hogy a Meta a választási időszakban 63 ideiglenes „break-glass” vészhelyzeti módosítással korlátozta a megbízhatatlan tartalmakat a kontrollcsoportban, így a kísérlet nem a hétköznapi algoritmust tesztelte. Másrészt Gauthier és munkatársai (2026, <em>Nature</em>) az X platformon végzett terepkísérlete bár a pártközi ellenszenvben itt sem talált elmozdulást, az X elköteleződési algoritmusára való átállás <strong>mérhetően eltolta a szakpolitikai nézeteket</strong>. Ráadásul a rangsoroló algoritmusok olyan szelekciós környezetet teremtenek, amely hosszú távon a felháborodást keltő tartalomgyártást jutalmazza.</p>
+
+            <div class="citations-box">
+              <h3 class="citations-title">Tudományos hivatkozások</h3>
+              <div class="citation-pills">
+                <a class="citation-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12106345/" target="_blank" rel="noopener noreferrer">Partner-phubbing metaanalízis (52 vizsgálat) <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf" target="_blank" rel="noopener noreferrer">U.S. Surgeon General jelentés (PDF) <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://pubmed.ncbi.nlm.nih.gov/37498999/" target="_blank" rel="noopener noreferrer">Guess et al. (2023) — Science <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://arxiv.org/html/2409.18393v1" target="_blank" rel="noopener noreferrer">„Break-glass” algoritmus-elemzés (2024) <span class="citation-ext" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== CHAPTER 5 ==================== -->
+          <article id="topic-5" class="topic-section" data-chapter-index="4" data-short-title="5. Tanulás, olvasás és képernyők az osztályteremben">
+            <span class="chapter-eyebrow">5. fejezet</span>
+            <h2>Tanulás, olvasás és digitális eszközök az osztályteremben</h2>
+
+            <div class="takeaway-box">
+              <span class="takeaway-label">Kulcsgondolat</span>
+              <p>Nem önmagában a képernyő hátráltatja a tanulást, hanem a görgetés, a szó szerinti gépelés, a kisgyermekkori háttértévé és az osztálytermi figyelemelterelés.</p>
+            </div>
+
+            <figure class="figure-block" tabindex="0" role="button" aria-label="5. ábra nagyítása: Olvasásértés, jegyzetelés és OECD PISA 2022 adatok" data-lightbox-title="5. ábra — Olvasásértés, jegyzetelés és osztálytermi eszközhasználat (PISA 2022)">
+              <div class="figure-stage">
+                <svg viewBox="0 0 760 635" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hárompaneles adatvizualizáció a képernyő-hátrányról, a kézírásos jegyzetelés előnyéről és az OECD PISA 2022 matematika pontkülönbségekről">
+                  <!-- PANEL A: Reading Comprehension -->
+                  <text x="16" y="24" font-size="13.5" class="svg-title">A. Olvasásértés: papírelőny képernyővel szemben (Hedges-féle g)</text>
+                  <text x="16" y="40" font-size="10.8" class="svg-subtitle">A papírelőny görgetésnél markáns, lapozós tabletnél gyakorlatilag eltűnik</text>
+
+                  <!-- Scale Panel A: 0.00 at x=255, 0.50 at x=655 => 800px per 1.0 unit -->
+                  <g stroke="var(--chart-grid)" stroke-width="1" stroke-dasharray="3,3">
+                    <line x1="255" y1="52" x2="255" y2="206"/>
+                    <line x1="335" y1="52" x2="335" y2="206"/>
+                    <line x1="415" y1="52" x2="415" y2="206"/>
+                    <line x1="495" y1="52" x2="495" y2="206"/>
+                    <line x1="575" y1="52" x2="575" y2="206"/>
+                    <line x1="655" y1="52" x2="655" y2="206"/>
+                  </g>
+
+                  <!-- 1. Görgetés vs. papír: 0.35-0.48 (range bar 535 to 639, light base 255 to 535) -->
+                  <text x="246" y="69" text-anchor="end" font-size="10.6" class="svg-label">Görgetés vs. papír (Clinton 2026)</text>
+                  <rect x="255" y="57" width="280" height="15" rx="3" fill="var(--chart-orange-soft)"/>
+                  <rect x="535" y="57" width="104" height="15" rx="3" fill="var(--chart-orange)"/>
+                  <text x="647" y="69" font-size="10.8" class="svg-val">0,35–0,48</text>
+
+                  <!-- 2. Időnyomás: 0.26 -> 208 -->
+                  <text x="246" y="94" text-anchor="end" font-size="10.6" class="svg-label">Időnyomásos olvasás (Delgado 2018)</text>
+                  <rect x="255" y="82" width="208" height="15" rx="3" fill="var(--chart-gray)"/>
+                  <text x="471" y="94" font-size="10.8" class="svg-val">0,26</text>
+
+                  <!-- 3. Clinton 2019: 0.25 -> 200 -->
+                  <text x="246" y="119" text-anchor="end" font-size="10.6" class="svg-label">Összesített papírelőny (Clinton 2019)</text>
+                  <rect x="255" y="107" width="200" height="15" rx="3" fill="var(--chart-gray)"/>
+                  <text x="463" y="119" font-size="10.8" class="svg-val">0,25</text>
+
+                  <!-- 4. Delgado 2018: 0.21 -> 168 -->
+                  <text x="246" y="144" text-anchor="end" font-size="10.6" class="svg-label">Összesített papírelőny (Delgado 2018)</text>
+                  <rect x="255" y="132" width="168" height="15" rx="3" fill="var(--chart-gray)"/>
+                  <text x="431" y="144" font-size="10.8" class="svg-val">0,21</text>
+
+                  <!-- 5. Saját tempó: 0.09 -> 72 -->
+                  <text x="246" y="169" text-anchor="end" font-size="10.6" class="svg-sublabel">Saját tempójú olvasás (Delgado 2018)</text>
+                  <rect x="255" y="157" width="72" height="15" rx="3" fill="var(--chart-gray-soft)"/>
+                  <text x="335" y="169" font-size="10.5" class="svg-sublabel">0,09</text>
+
+                  <!-- 6. Lapozós tablet: 0.03 n.sz. -> 24 -->
+                  <text x="246" y="194" text-anchor="end" font-size="10.6" class="svg-label">Lapozós tablet, görgetés nélkül (2026)</text>
+                  <rect x="255" y="182" width="24" height="15" rx="3" fill="var(--chart-green)"/>
+                  <text x="287" y="194" font-size="10.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-green)">0,03 (n.sz.)</text>
+
+                  <g font-size="9.5" class="svg-axis" text-anchor="middle">
+                    <text x="255" y="219">0,00</text>
+                    <text x="335" y="219">0,10</text>
+                    <text x="415" y="219">0,20</text>
+                    <text x="495" y="219">0,30</text>
+                    <text x="575" y="219">0,40</text>
+                    <text x="655" y="219">0,50</text>
+                  </g>
+
+                  <line x1="16" y1="234" x2="744" y2="234" stroke="var(--border-color)" stroke-width="1"/>
+
+                  <!-- PANEL B: Note-Taking -->
+                  <text x="16" y="256" font-size="13.5" class="svg-title">B. Előadás-jegyzetelés: kézírás előnye gépeléssel szemben (Flanigan et al., 2024)</text>
+                  <text x="16" y="272" font-size="10.8" class="svg-subtitle">Hedges-féle g (24 vizsgálat); átolvasással több mint kétszeresére nő a kézírás előnye</text>
+
+                  <!-- Scale Panel B: 0.00 at x=255, 0.60 at x=655 => 666.7px per 1.0 unit -->
+                  <g stroke="var(--chart-grid)" stroke-width="1" stroke-dasharray="3,3">
+                    <line x1="255" y1="284" x2="255" y2="394"/>
+                    <line x1="388.3" y1="284" x2="388.3" y2="394"/>
+                    <line x1="521.7" y1="284" x2="521.7" y2="394"/>
+                    <line x1="655" y1="284" x2="655" y2="394"/>
+                  </g>
+
+                  <!-- 1. Átolvasással: 0.421 (CI 0.287-0.554) -> w=280.7, ci 446.3 to 624.3 -->
+                  <text x="246" y="302" text-anchor="end" font-size="10.6" class="svg-label">Jegyzet átolvasásával (k = 9)</text>
+                  <rect x="255" y="290" width="280.7" height="16" rx="3" fill="var(--chart-blue)"/>
+                  <line x1="446.3" y1="298" x2="624.3" y2="298" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="446.3" y1="294" x2="446.3" y2="302" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="624.3" y1="294" x2="624.3" y2="302" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <text x="633" y="302" font-size="10.8" class="svg-val">0,421</text>
+
+                  <!-- 2. Késleltetett teszt: 0.276 -> w=184 -->
+                  <text x="246" y="328" text-anchor="end" font-size="10.6" class="svg-label">Késleltetett teszt (&ge;1 óra, k = 20)</text>
+                  <rect x="255" y="316" width="184" height="16" rx="3" fill="var(--chart-gray)"/>
+                  <text x="447" y="328" font-size="10.8" class="svg-val">0,276</text>
+
+                  <!-- 3. Összesített hatás: 0.248 -> w=165.3 -->
+                  <text x="246" y="354" text-anchor="end" font-size="10.6" class="svg-label">Összesített hatás (24 vizsgálat)</text>
+                  <rect x="255" y="342" width="165.3" height="16" rx="3" fill="var(--chart-gray)"/>
+                  <text x="428" y="354" font-size="10.8" class="svg-val">0,248</text>
+
+                  <!-- 4. Átolvasás nélkül: 0.208 -> w=138.7 -->
+                  <text x="246" y="380" text-anchor="end" font-size="10.6" class="svg-sublabel">Átolvasás nélkül (k = 34)</text>
+                  <rect x="255" y="368" width="138.7" height="16" rx="3" fill="var(--chart-gray-soft)"/>
+                  <text x="402" y="380" font-size="10.8" class="svg-val">0,208</text>
+
+                  <g font-size="9.5" class="svg-axis" text-anchor="middle">
+                    <text x="255" y="407">0,00</text>
+                    <text x="388.3" y="407">0,20</text>
+                    <text x="521.7" y="407">0,40</text>
+                    <text x="655" y="407">0,60</text>
+                  </g>
+
+                  <line x1="16" y1="422" x2="744" y2="422" stroke="var(--border-color)" stroke-width="1"/>
+
+                  <!-- PANEL C: OECD PISA 2022 -->
+                  <text x="16" y="444" font-size="13.5" class="svg-title">C. Osztálytermi eszközhasználat: OECD PISA 2022 matematika pontkülönbségek</text>
+                  <text x="16" y="460" font-size="10.8" class="svg-subtitle">Társadalmi-gazdasági háttérre korrigálva (~20 PISA-pont ≈ 1 tanévnyi lemaradás vagy előny)</text>
+
+                  <!-- Scale Panel C: -60 at x=255, +30 at x=660 => 4.5px per point; 0 is at x=525 -->
+                  <g stroke="var(--chart-grid)" stroke-width="1" stroke-dasharray="3,3">
+                    <line x1="300" y1="476" x2="300" y2="594"/>
+                    <line x1="390" y1="476" x2="390" y2="594"/>
+                    <line x1="480" y1="476" x2="480" y2="594"/>
+                    <line x1="570" y1="476" x2="570" y2="594"/>
+                    <line x1="615" y1="476" x2="615" y2="594"/>
+                  </g>
+                  <line x1="525" y1="476" x2="525" y2="594" stroke="var(--brand-primary)" stroke-width="1.3" opacity="0.7"/>
+
+                  <!-- 1. +14 pont tanulásra -> w=63 from 525 to 588 -->
+                  <text x="246" y="502" text-anchor="end" font-size="10.8" class="svg-label">Max. 1 óra/nap tanulásra (vs. nincs)</text>
+                  <rect x="525" y="487" width="63" height="22" rx="4" fill="var(--chart-blue)"/>
+                  <text x="596" y="502" font-size="11.2" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-blue)">+14 pont</text>
+
+                  <!-- 2. -15 pont társak miatt -> w=67.5 from 457.5 to 525 -->
+                  <text x="246" y="538" text-anchor="end" font-size="10.8" class="svg-label">Társak eszközei miatti figyelemelterelés</text>
+                  <rect x="457.5" y="523" width="67.5" height="22" rx="4" fill="var(--chart-red)"/>
+                  <text x="449" y="538" text-anchor="end" font-size="11.2" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-red)">−15 pont</text>
+
+                  <!-- 3. -49 pont szabadidős túlzás -> w=220.5 from 304.5 to 525 -->
+                  <text x="246" y="574" text-anchor="end" font-size="10.8" class="svg-label">5–7 óra iskolai szabadidős használat</text>
+                  <rect x="304.5" y="559" width="220.5" height="22" rx="4" fill="var(--chart-red)"/>
+                  <text x="296" y="574" text-anchor="end" font-size="11.2" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-red)">−49 pont</text>
+
+                  <g font-size="9.5" class="svg-axis" text-anchor="middle">
+                    <text x="300" y="612">−50</text>
+                    <text x="390" y="612">−30</text>
+                    <text x="480" y="612">−10</text>
+                    <text x="525" y="612">0</text>
+                    <text x="570" y="612">+10</text>
+                    <text x="615" y="612">+20</text>
+                  </g>
+                </svg>
+              </div>
+              <figcaption class="figure-footer">
+                <span class="figure-caption">5. ábra: A görgetés, a szó szerinti gépelés és a fegyelmezetlen osztálytermi eszközhasználat okozza a tanulási hátrányt, nem önmagában a digitális hordozó.</span>
+                <span class="zoom-badge">Nagyítás</span>
+              </figcaption>
+            </figure>
+
+            <p>A koragyermekkori nyelvfejlődésnél rajzolódik ki a legélesebben a mennyiség és a minőség közötti különbség. Madigan és munkatársai (2020, <em>JAMA Pediatrics</em>) 42 vizsgálat 18 905 gyermekének adatai alapján megállapították, hogy a nagyobb képernyőmennyiség (r = −0,14) és különösen a <strong>háttértévé</strong> (r = −0,19) gyengébb nyelvi készségekkel jár együtt, míg az <strong>oktató tartalom</strong> (r = +0,13), a <strong>gondozói együttnézés</strong> (r = +0,16) és a későbbi életkori kezdet (r = +0,17) pozitív irányú kapcsolatot mutat. A háttérben álló mechanizmus az élő, válaszkész felnőtt beszéd kiszorítása: egész napos otthoni hangfelvételek (Brushe et al., 2024) szerint óránként több száz felnőtt szóval kevesebb hangzik el hallható háttértévé mellett.</p>
+
+            <h3>Olvasásértés és jegyzetelés: mi okozza valójában a különbséget?</h3>
+            <p>Több nagy metaanalízis (Delgado et al., 2018: 171 055 olvasó, g = −0,21; Clinton, 2019: g = −0,25) igazolt egy szerény, de megbízható <span class="glossary-term" tabindex="0" data-term="kepernyo-hatrany">képernyő-hátrány hatást</span>, főként 1 000 szónál hosszabb ismeretterjesztő szövegeknél és időnyomás alatt (g = −0,26 vs. saját tempóban g = −0,09). <strong>Clinton (2026) hálózati metaanalízise</strong> azonban pontosan izolálta a mechanikai okot: amikor <strong>görgetni kell</strong>, a papír jelentősen jobb (<strong>g = 0,35–0,48</strong>), mert a görgetés szétzilálja a szöveg térbeli „hol volt a lapon” kognitív térképét; amikor viszont a szöveg <strong>lapozós, görgetésmentes</strong> formátumban jelenik meg, a megbízható különbség eltűnik (lapozós tabletnél <strong>g = 0,03</strong>, nem szignifikáns).</p>
+
+            <p>Előadás-jegyzetelésnél Flanigan és munkatársai (2024, <em>Educational Psychology Review</em>) 24 vizsgálatot összegző metaanalízise egyértelmű teljesítményelőnyt igazolt a <strong>kézírás</strong> javára a gépeléssel szemben (<strong>g = 0,248</strong>, p &lt; 0,001). A lassabb fizikai tempó szelektív, generatív feldolgozásra és ábrák rögzítésére késztet — és a kézírás előnye több mint kétszeresére nő (<strong>g = 0,421</strong> vs. 0,208), amikor a hallgatók a vizsga előtt átolvassák a jegyzeteiket.</p>
+
+            <h3>OECD PISA 2022 és az iskolai mobiltiltások vegyes mérlege</h3>
+            <p>Az <strong>OECD PISA 2022</strong> adatai (társadalmi-gazdasági háttérre korrigálva) élesen elkülönítik a célzott pedagógiai használatot a széteső figyelemtől: napi legfeljebb egy óra tanulási célú digitális eszközhasználat <strong>+14 ponttal</strong> magasabb matematikai teljesítménnyel járt együtt (bár a pedagógia nélküli puszta hardverosztás — például a perui <em>One Laptop per Child</em> program — nulla eredményt hozott). Ezzel szemben a 15 évesek 65%-a tapasztalt figyelemelterelést matekórán: a társak eszközei miatt megzavart diákok <strong>−15 ponttal</strong> (kb. háromnegyed tanévvel), a napi 5–7 órát iskolai szabadidős eszközhasználattal töltők pedig <strong>−49 ponttal</strong> maradtak el.</p>
+
+            <p>Az <strong>iskolai mobiltiltások</strong> hatásáról azonban meglepően vegyesek a legfrissebb nagymintás bizonyítékok. A brit SMART Schools vizsgálat (Goodyear et al., 2025, <em>The Lancet Regional Health–Europe</em>) és egy 70 izlandi iskolát érintő 2026-os vizsgálat (23 938 megfigyelés) önmagában a tiltástól nem talált érdemi javulást a mentális jóllétben, a szorongásban vagy a tanulmányi eredményekben. Ezzel szemben Dél-Ausztráliában (Baggio et al., 2025) enyhe csökkenést mértek a pszichés distresszben, korábbi brit adatok pedig alacsonyabb teljesítményű tanulóknál jeleztek előrelépést. A szakirodalmi összegzések szerint az elszigetelt tiltás nem csökkenti az iskolán kívüli használatot — a leghatékonyabb az átlátható, következetes osztálytermi szabályozás és a tudatos digitális önszabályozás tanítása együtt.</p>
+
+            <div class="citations-box">
+              <h3 class="citations-title">Tudományos hivatkozások</h3>
+              <div class="citation-pills">
+                <a class="citation-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7091394/" target="_blank" rel="noopener noreferrer">Madigan et al. (2020) — JAMA Pediatrics <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://www.uv.es/lasalgon/papers/Delgado%202018%20dont%20throw%20away%20your%20printed%20books.pdf" target="_blank" rel="noopener noreferrer">Delgado et al. (2018) — Olvasás metaanalízis <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://utstat.toronto.edu/reid/sta2212s/lecturenotesmeta.pdf" target="_blank" rel="noopener noreferrer">Flanigan et al. (2024) — Jegyzetelés metaanalízis <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en.html" target="_blank" rel="noopener noreferrer">OECD PISA 2022 eredmények <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13714660/" target="_blank" rel="noopener noreferrer">Izlandi iskolai mobiltiltás (2026) <span class="citation-ext" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== CHAPTER 6 ==================== -->
+          <article id="topic-6" class="topic-section" data-chapter-index="5" data-short-title="6. Mi működik valóban?">
+            <span class="chapter-eyebrow">6. fejezet</span>
+            <h2>Mi működik valóban? Súrlódás, digitális szünet és terápia</h2>
+
+            <div class="takeaway-box">
+              <span class="takeaway-label">Kulcsgondolat</span>
+              <p>A passzív képernyőidő-mérés és a literális „dopaminböjt” nem működik; a használatot a beépített apró akadályok (<span class="glossary-term" tabindex="0" data-term="surlodas">viselkedési súrlódás</span>), a legalább 1–3 hetes mérséklés, súlyos esetekben pedig a kognitív viselkedésterápia és a multimodális kezelés csökkenti.</p>
+            </div>
+
+            <figure class="figure-block" tabindex="0" role="button" aria-label="6. ábra nagyítása: Viselkedési súrlódás és klinikai terápiák hatékonysága" data-lightbox-title="6. ábra — Viselkedési súrlódás terepkísérletekben és klinikai terápiák hatékonysága">
+              <div class="figure-stage">
+                <svg viewBox="0 0 760 545" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sávdiagram a viselkedési súrlódás objektíven mért használatcsökkentő hatásáról és a klinikai terápiák tünetcsökkentő hatásméreteiről">
+                  <!-- PANEL A -->
+                  <text x="16" y="24" font-size="14" class="svg-title">A. Viselkedési terepkísérletek — objektíven mért használatcsökkenés (%)</text>
+                  <text x="16" y="42" font-size="11" class="svg-subtitle">A beépített apró akadályok 16–38%-kal csökkentik a használatot, míg a puszta emlékeztetők hatástalanok</text>
+
+                  <!-- Legend A -->
+                  <rect x="16" y="54" width="11" height="11" rx="2" fill="var(--chart-blue)"/>
+                  <text x="32" y="64" font-size="10.2" class="svg-sublabel">Súrlódás / önterelő eszköz</text>
+                  <rect x="200" y="54" width="11" height="11" rx="2" fill="var(--chart-gray)"/>
+                  <text x="216" y="64" font-size="10.2" class="svg-sublabel">Ösztönző / összesített RCT</text>
+                  <rect x="392" y="54" width="11" height="11" rx="2" fill="var(--chart-gray-soft)"/>
+                  <text x="408" y="64" font-size="10.2" class="svg-sublabel">Nem szignifikáns</text>
+
+                  <!-- Scale Panel A: 0% at x=255, 45% at x=660 => 9px per 1% -->
+                  <g stroke="var(--chart-grid)" stroke-width="1" stroke-dasharray="3,3">
+                    <line x1="255" y1="76" x2="255" y2="278"/>
+                    <line x1="345" y1="76" x2="345" y2="278"/>
+                    <line x1="435" y1="76" x2="435" y2="278"/>
+                    <line x1="525" y1="76" x2="525" y2="278"/>
+                    <line x1="615" y1="76" x2="615" y2="278"/>
+                  </g>
+
+                  <!-- Bars Panel A (7 rows, step 27) -->
+                  <text x="246" y="96" text-anchor="end" font-size="10.4" class="svg-label">Anyagi ösztönző (2,50 $/óra, 2022)</text>
+                  <rect x="255" y="83" width="351" height="17" rx="3" fill="var(--chart-gray)"/>
+                  <text x="614" y="96" font-size="11" class="svg-val">39%</text>
+
+                  <text x="246" y="123" text-anchor="end" font-size="10.6" class="svg-label">6 mp várakozóképernyő (Hansen 2026)</text>
+                  <rect x="255" y="110" width="342" height="17" rx="3" fill="var(--chart-blue)"/>
+                  <text x="605" y="123" font-size="11" class="svg-val">38%</text>
+
+                  <text x="246" y="150" text-anchor="end" font-size="10.6" class="svg-label">10 mp súrlódás + kérdés (Grüning 2023)</text>
+                  <rect x="255" y="137" width="324" height="17" rx="3" fill="var(--chart-blue)"/>
+                  <text x="587" y="150" font-size="11" class="svg-val">36%</text>
+
+                  <text x="246" y="177" text-anchor="end" font-size="10.6" class="svg-label">Saját terv + újrakérdezés (Hansen 2026)</text>
+                  <rect x="255" y="164" width="306" height="17" rx="3" fill="var(--chart-blue)"/>
+                  <text x="569" y="177" font-size="11" class="svg-val">34%</text>
+
+                  <!-- Pooled 33% (CI 22-43) -->
+                  <text x="246" y="204" text-anchor="end" font-size="10.6" class="svg-label">10 randomizált kísérlet összhatása</text>
+                  <rect x="255" y="191" width="297" height="17" rx="3" fill="var(--chart-gray)"/>
+                  <line x1="453" y1="199.5" x2="642" y2="199.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="453" y1="195.5" x2="453" y2="203.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="642" y1="195.5" x2="642" y2="203.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <text x="650" y="204" font-size="11" class="svg-val">33%</text>
+
+                  <text x="246" y="231" text-anchor="end" font-size="10.6" class="svg-label">Nehezen átléphető limit (Allcott 2022)</text>
+                  <rect x="255" y="218" width="144" height="17" rx="3" fill="var(--chart-blue)"/>
+                  <text x="407" y="231" font-size="11" class="svg-val">16%</text>
+
+                  <text x="246" y="258" text-anchor="end" font-size="10.6" class="svg-sublabel">Puszta önreflexiós emlékeztető (2026)</text>
+                  <rect x="255" y="245" width="31.5" height="17" rx="3" fill="var(--chart-gray-soft)"/>
+                  <text x="295" y="258" font-size="10.5" class="svg-sublabel">3,5% n.sz.</text>
+
+                  <g font-size="9.6" class="svg-axis" text-anchor="middle">
+                    <text x="255" y="294">0%</text>
+                    <text x="345" y="294">10%</text>
+                    <text x="435" y="294">20%</text>
+                    <text x="525" y="294">30%</text>
+                    <text x="615" y="294">40%</text>
+                  </g>
+
+                  <line x1="16" y1="312" x2="744" y2="312" stroke="var(--border-color)" stroke-width="1"/>
+
+                  <!-- PANEL B: Clinical Therapies -->
+                  <text x="16" y="335" font-size="14" class="svg-title">B. Klinikai terápiák ernyő-metaanalízis — tünetcsökkenés (SMD)</text>
+                  <text x="16" y="352" font-size="11" class="svg-subtitle">Zhang et al. (2026): 29 metaanalízis, N = 66 530 fő (minél negatívabb, annál nagyobb javulás)</text>
+
+                  <!-- GRADE Warning Pill -->
+                  <rect x="520" y="324" width="224" height="24" rx="12" fill="var(--chart-orange-soft)" stroke="var(--chart-orange)" stroke-width="1"/>
+                  <text x="632" y="340" text-anchor="middle" font-size="10" font-weight="700" font-family="Plus Jakarta Sans, sans-serif" fill="var(--chart-orange)">GRADE bizonyosság: alacsony (I² = 95,1%)</text>
+
+                  <!-- Scale Panel B: -2.0 at x=255, 0.0 at x=575 => 160px per 1.0 unit -->
+                  <g stroke="var(--chart-grid)" stroke-width="1" stroke-dasharray="3,3">
+                    <line x1="255" y1="368" x2="255" y2="508"/>
+                    <line x1="335" y1="368" x2="335" y2="508"/>
+                    <line x1="415" y1="368" x2="415" y2="508"/>
+                    <line x1="495" y1="368" x2="495" y2="508"/>
+                  </g>
+                  <line x1="575" y1="368" x2="575" y2="508" stroke="var(--brand-primary)" stroke-width="1.3" opacity="0.7"/>
+
+                  <!-- 1. Internetfüggőség: -1.70 (CI -1.99 to -1.42) -> x=303, w=272; ci 256.6 to 347.8 -->
+                  <text x="246" y="390" text-anchor="end" font-size="10.8" class="svg-label">Internetfüggőség (alcsoport)</text>
+                  <rect x="303" y="376" width="272" height="19" rx="3" fill="var(--chart-blue)"/>
+                  <line x1="256.6" y1="385.5" x2="347.8" y2="385.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="256.6" y1="381.5" x2="256.6" y2="389.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="347.8" y1="381.5" x2="347.8" y2="389.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <text x="586" y="390" font-size="10.8" class="svg-val">−1,70 [−1,99; −1,42]</text>
+
+                  <!-- 2. Összesített: -1.44 (CI -1.67 to -1.21) -> x=344.6, w=230.4; ci 307.8 to 381.4 -->
+                  <text x="246" y="423" text-anchor="end" font-size="10.8" class="svg-label">Összesített digitális függőség</text>
+                  <rect x="344.6" y="409" width="230.4" height="19" rx="3" fill="var(--chart-green)"/>
+                  <line x1="307.8" y1="418.5" x2="381.4" y2="418.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="307.8" y1="414.5" x2="307.8" y2="422.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="381.4" y1="414.5" x2="381.4" y2="422.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <text x="586" y="423" font-size="10.8" class="svg-val">−1,44 [−1,67; −1,21]</text>
+
+                  <!-- 3. Videójáték-zavar: -0.82 (CI -1.09 to -0.56) -> x=443.8, w=131.2; ci 400.6 to 485.4 -->
+                  <text x="246" y="456" text-anchor="end" font-size="10.8" class="svg-label">Videójáték-zavar (alcsoport)</text>
+                  <rect x="443.8" y="442" width="131.2" height="19" rx="3" fill="var(--chart-blue)"/>
+                  <line x1="400.6" y1="451.5" x2="485.4" y2="451.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="400.6" y1="447.5" x2="400.6" y2="455.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="485.4" y1="447.5" x2="485.4" y2="455.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <text x="586" y="456" font-size="10.8" class="svg-val">−0,82 [−1,09; −0,56]</text>
+
+                  <!-- 4. Okostelefon: -0.80 (CI -1.39 to -0.21) -> x=447, w=128; ci 352.6 to 541.4 -->
+                  <text x="246" y="489" text-anchor="end" font-size="10.8" class="svg-label">Okostelefon-függőség (alcsoport)</text>
+                  <rect x="447" y="475" width="128" height="19" rx="3" fill="var(--chart-blue)"/>
+                  <line x1="352.6" y1="484.5" x2="541.4" y2="484.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="352.6" y1="480.5" x2="352.6" y2="488.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <line x1="541.4" y1="480.5" x2="541.4" y2="488.5" stroke="var(--brand-primary)" stroke-width="1.6"/>
+                  <text x="586" y="489" font-size="10.8" class="svg-val">−0,80 [−1,39; −0,21]</text>
+
+                  <g font-size="9.6" class="svg-axis" text-anchor="middle">
+                    <text x="255" y="525">−2,0</text>
+                    <text x="335" y="525">−1,5</text>
+                    <text x="415" y="525">−1,0</text>
+                    <text x="495" y="525">−0,5</text>
+                    <text x="575" y="525">0,0</text>
+                  </g>
+                </svg>
+              </div>
+              <figcaption class="figure-footer">
+                <span class="figure-caption">6. ábra: Az impulzus pillanatába épített 6–10 másodperces várakozás érdemben csökkenti a használatot; súlyos esetekben a CBT és a multimodális terápia hatékony.</span>
+                <span class="zoom-badge">Nagyítás</span>
+              </figcaption>
+            </figure>
+
+            <p>Objektív eszköznaplózásra épülő terepkísérletek világos elvet igazolnak: a passzív képernyőidő-kijelzők és a kötelező szünet nélküli önreflexiós figyelmeztetések alig érnek el változást (Hansen et al., 2026: nem szignifikáns 3,5%-os csökkenés). Ezzel szemben az impulzus pillanatába épített apró akadály — egy <strong>6–10 másodperces nyitási késleltetés</strong> kilépési lehetőséggel (Grüning et al., 2023, <em>PNAS</em>; Hansen et al., 2026) — hat hét alatt <strong>36–38%-kal</strong> csökkentette a közösségimédia-használatot. Az előre beállított, nehezen átléphető alkalmazáskorlátok 12 héten át tartós <strong>16%-os</strong> csökkenést eredményeztek (Allcott et al., 2022, <em>AER</em>), a kijelző <strong>szürkeárnyalatos</strong> módja pedig napi 20–50 perccel mérsékelte a képernyőidőt (bár a napi feloldások számát nem csökkentette).</p>
+
+            <p>Fontos tanulság a <strong>visszapattanási és helyettesítési hatás</strong>: a korlátok feloldásakor a használat nagyrészt visszatér (Castelo et al., 2025 vizsgálatában 314 percről 161 percre esett, majd két héttel később 265 percre ugrott vissza), vagy más alkalmazásokra terelődik át, ha a felszabaduló időt nem töltik ki tudatosan offline programok. A „digitális detox” kísérletek (20 RCT, 2025; Johns Hopkins újraelemzések) szerint a mérhető jólléti hatáshoz <strong>legalább 1 hét</strong> (ideálisan kb. 3 hét) szükséges, és a <strong>strukturált mérséklés</strong> (például napi ~30 perces keret) gyakran felülmúlja a merev teljes tiltást.</p>
+
+            <p>Súlyos, funkcióromlással járó klinikai esetekben (mint a BNO-11 szerinti videójáték-zavar) a strukturált terápia jelentős tünetcsökkenést hoz. Zhang és munkatársai (2026, <em>JMIR</em>) <strong>29 metaanalízis 66 530 résztvevőjének</strong> adatait összegezve nagy összesített hatást találtak (<strong>SMD = −1,44</strong>), amelyben a kognitív viselkedésterápia (CBT) az első vonalbeli kezelés, a multimodális programok (pszichoterápia + strukturált testmozgás vagy családterápia) pedig még hatékonyabbak. A kutatók ugyanakkor figyelmeztetnek, hogy a magas heterogenitás (I² = 95,13%) és a rövid utánkövetés miatt az összesített GRADE bizonyosság jelenleg alacsony.</p>
+
+            <!-- 4 Methodological Filters Checklist Box -->
+            <div class="filters-box">
+              <h3 class="filters-box-title">4 módszertani szűrő az új kutatási hírek kritikus értékeléséhez</h3>
+              <p class="filters-box-intro">Mielőtt készpénznek veszünk egy vírusként terjedő főcímet a képernyők agyi vagy mentális hatásairól, érdemes ezt a négy kérdést ellenőrizni:</p>
+              <div class="filters-grid">
+                <div class="filter-item">
+                  <span class="filter-num">1</span>
+                  <div>
+                    <h4>Objektív naplózás vagy önbevallás?</h4>
+                    <p>Szoftveres eszköznaplóval mérték a használatot, vagy pontatlan kérdőívvel (amely csak 6,1%-ban pontos ±5%-on belül)?</p>
+                  </div>
+                </div>
+                <div class="filter-item">
+                  <span class="filter-num">2</span>
+                  <div>
+                    <h4>Longitudinális/RCT vagy keresztmetszeti?</h4>
+                    <p>Kizárja-e a vizsgálat a fordított okságot (amikor a már eleve feszült vagy depressziós fiatalok nyúlnak gyakrabban a telefonhoz)?</p>
+                  </div>
+                </div>
+                <div class="filter-item">
+                  <span class="filter-num">3</span>
+                  <div>
+                    <h4>Mekkora a képalkotó minta?</h4>
+                    <p>Több száz vagy több ezer résztvevőn alapul-e az MRI-eredmény (Marek et al., 2022), nem pedig 20–50 fős, zajos mintán?</p>
+                  </div>
+                </div>
+                <div class="filter-item">
+                  <span class="filter-num">4</span>
+                  <div>
+                    <h4>Látszik-e az egyéni eltérés?</h4>
+                    <p>Figyelembe veszi-e az egyéni heterogenitást, vagy egy apró populációs átlagot általánosít minden egyes felhasználóra?</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="citations-box">
+              <h3 class="citations-title">Tudományos hivatkozások</h3>
+              <div class="citation-pills">
+                <a class="citation-link" href="https://www.researchgate.net/publication/368573395_Directing_smartphone_use_through_the_self-nudge_app_one_sec" target="_blank" rel="noopener noreferrer">Grüning et al. (2023) — PNAS (one sec) <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://www.mdpi.com/2076-328x/15/3/290" target="_blank" rel="noopener noreferrer">Digitális detox 20 RCT metaanalízis (2025) <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://pure.johnshopkins.edu/en/publications/social-media-reduction-or-abstinence-interventions-are-providing-/" target="_blank" rel="noopener noreferrer">Johns Hopkins mérséklés vs. tiltás (Thrul et al.) <span class="citation-ext" aria-hidden="true">↗</span></a>
+                <a class="citation-link" href="https://www.researchgate.net/publication/400483135_Effectiveness_of_Interventions_for_Internet_Smartphone_and_Gaming_Addictions_Umbrella_Review_and_Meta-Meta-Analysis" target="_blank" rel="noopener noreferrer">Zhang et al. (2026) — JMIR ernyő-metaanalízis <span class="citation-ext" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== MYTH VS REALITY (LINEAR VIEW) ==================== -->
+          <section id="myth-section" class="section-card">
+            <div class="section-header">
+              <span class="chapter-eyebrow">Gyors tényellenőrzés</span>
+              <h2>Mítosz vs. valóság</h2>
+              <p class="section-subtitle">A hat legelterjedtebb közbeszédbeli állítás összevetése a nagymintás, szisztematikus kutatási bizonyítékokkal.</p>
+            </div>
+
+            <div class="myth-grid" id="canonical-myth-grid">
+              <article class="myth-card">
+                <div class="myth-top">
+                  <span class="myth-kicker">1. állítás</span>
+                  <span class="verdict-badge verdict-false">Hamis</span>
+                </div>
+                <p class="myth-claim">„Az okostelefonok digitális kokainként működnek és kimerítik a dopamint.”</p>
+                <p class="myth-reality">A videójáték ~100%-os sztriatális dopamin-növekedést okoz (természetes jutalmak szintje; meditáció: ~65%), szemben a metamfetamin &gt;1000%-os kiugrásával. A dopamin előrejelzési hibajelző („akarás”), nem kiüríthető örömtartály.</p>
+              </article>
+
+              <article class="myth-card">
+                <div class="myth-top">
+                  <span class="myth-kicker">2. állítás</span>
+                  <span class="verdict-badge verdict-false">Hamis (forrás nélküli adat)</span>
+                </div>
+                <p class="myth-claim">„Az emberi figyelem 8 másodpercre csökkent — rövidebb, mint egy aranyhalé.”</p>
+                <p class="myth-reality">A szám egy 2015-ös marketingjelentés forrás nélküli hivatkozásából ered; sem emberre, sem aranyhalra nincs mögötte vizsgálat. Objektív mérések szerint viszont az önkéntes képernyőváltás valóban ~2,5 percről ~47 másodpercre rövidült.</p>
+              </article>
+
+              <article class="myth-card">
+                <div class="myth-top">
+                  <span class="myth-kicker">3. állítás</span>
+                  <span class="verdict-badge verdict-warning">Túlzás</span>
+                </div>
+                <p class="myth-claim">„A képernyők láthatóan átkábelezik és károsítják minden gyermek agyát.”</p>
+                <p class="myth-reality">A 4 557–7 375 gyermeket követő longitudinális ABCD-vizsgálatok elenyésző hatásokat (β = 0,002–0,061) vagy nulla 2 éves érési hatást találtak; a valós agy–viselkedés összefüggések átlagosan |r| = 0,01–0,06 körüliek.</p>
+              </article>
+
+              <article class="myth-card">
+                <div class="myth-top">
+                  <span class="myth-kicker">4. állítás</span>
+                  <span class="verdict-badge verdict-warning">Félrevezető</span>
+                </div>
+                <p class="myth-claim">„Az emberek 25–40%-a klinikailag függő a telefonjától.”</p>
+                <p class="myth-reality">Ezek tág szűrőkérdőíves küszöbök, nem klinikai diagnózisok. Szigorú funkcióromlási feltételekkel az okostelefon-probléma ~0,75–1,2%, a hivatalos BNO-11 videójáték-zavar pedig ~2–3%.</p>
+              </article>
+
+              <article class="myth-card">
+                <div class="myth-top">
+                  <span class="myth-kicker">5. állítás</span>
+                  <span class="verdict-badge verdict-warning">Leegyszerűsítő</span>
+                </div>
+                <p class="myth-claim">„A passzív görgetés minden kamasz mentális egészségét tönkreteszi.”</p>
+                <p class="myth-reality">Egyénen belüli vizsgálatok a serdülők 80%-ánál cáfolják ezt (46% boldogabb, 44% változatlan, 10% rosszabbul érzi magát). A károk a sérülékeny alcsoportokban, társas összehasonlítás és alváskiszorítás révén koncentrálódnak.</p>
+              </article>
+
+              <article class="myth-card">
+                <div class="myth-top">
+                  <span class="myth-kicker">6. állítás</span>
+                  <span class="verdict-badge verdict-supported">Alátámasztott (megfigyeléses + RCT)</span>
+                </div>
+                <p class="myth-claim">„A rövid videók és az állandó mobilnet-elérés rontják a fókuszt és az alvást.”</p>
+                <p class="myth-reality">71 vizsgálat (98 299 fő) metaanalízise szerint az intenzív rövidvideó-használat együtt jár gyengébb gátló kontrollal (r = −0,41) és figyelemmel (r = −0,38); a kéthetes mobilnet-blokkolás pedig okságilag javítja a tartós figyelmet és az alvást.</p>
+              </article>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         VIEW 2: TÉMAKÖR FÓKUSZ (CARDS / SLIDER LAYOUT)
+         ==================================================================== -->
+    <div id="view-focus" class="view-panel">
+      <div class="focus-container">
+        <div class="focus-nav-bar">
+          <div class="focus-top-row">
+            <span class="focus-counter" id="focus-counter">1 / 6. témakör</span>
+            <div class="focus-step-btns">
+              <button type="button" class="step-btn" id="focus-prev">← Előző témakör</button>
+              <button type="button" class="step-btn" id="focus-next">Következő témakör →</button>
+            </div>
+          </div>
+          <div class="focus-pills" id="focus-pills" role="tablist" aria-label="Témakör választó"></div>
+        </div>
+
+        <div id="focus-stage" class="fade-in"></div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         VIEW 3: ÖSSZEHASONLÍTÓ MÁTRIX (+ MÍTOSZ VS. VALÓSÁG)
+         ==================================================================== -->
+    <div id="view-matrix" class="view-panel">
+      <div class="matrix-stack">
+        <section class="section-card">
+          <div class="section-header">
+            <span class="chapter-eyebrow">Szintetizáló áttekintés</span>
+            <h2>Tudományos összehasonlító mátrix</h2>
+            <p class="section-subtitle">Négy markánsan elkülönülő digitális használati minta és beavatkozási stratégia a nemzetközi bizonyítékok tükrében.</p>
+          </div>
+
+          <div class="matrix-grid">
+            <article class="matrix-card">
+              <div>
+                <span class="matrix-num">1</span>
+                <h3>Klinikai viselkedési függőség (pl. videójáték-zavar)</h3>
+                <p>Legalább 12 hónapja fennálló kontrollvesztés és súlyos életvezetési funkcióromlás. Fázisspecifikus fronto-sztriatális eltérésekkel jár, első vonalbeli kezelése a kognitív viselkedésterápia (CBT) és a multimodális ellátás.</p>
+              </div>
+              <div class="tag-row">
+                <span class="tag-pill">BNO-11</span>
+                <span class="tag-pill">Funkcióromlás</span>
+                <span class="tag-pill">2–3% arány</span>
+              </div>
+            </article>
+
+            <article class="matrix-card">
+              <div>
+                <span class="matrix-num">2</span>
+                <h3>Gyors, algoritmikus hírfolyamok (rövid videók)</h3>
+                <p>Megállási pontok nélküli, folyamatos újdonságot adagoló felületek. A legerősebb megfigyeléses negatív kapcsolatot mutatják a gátló kontrollal (r = −0,41), a figyelemmel és az éjszakai alvással.</p>
+              </div>
+              <div class="tag-row">
+                <span class="tag-pill">Végtelen görgetés</span>
+                <span class="tag-pill">Gátló kontroll</span>
+                <span class="tag-pill">Alváskiszorítás</span>
+              </div>
+            </article>
+
+            <article class="matrix-card">
+              <div>
+                <span class="matrix-num">3</span>
+                <h3>Célzott, strukturált digitális használat</h3>
+                <p>Jól megtervezett pedagógiai vagy kommunikációs célú eszközhasználat. Lapozós olvasásnál eltűnik a képernyő-hátrány (g = 0,03), a gondozói együttnézés támogatja a nyelvet, napi max. 1 óra tanulási használat pedig pozitív PISA-eredménnyel jár.</p>
+              </div>
+              <div class="tag-row">
+                <span class="tag-pill">Lapozott olvasás</span>
+                <span class="tag-pill">Együttnézés</span>
+                <span class="tag-pill">+14 PISA pont</span>
+              </div>
+            </article>
+
+            <article class="matrix-card">
+              <div>
+                <span class="matrix-num">4</span>
+                <h3>Környezeti súrlódás és hibrid stratégia</h3>
+                <p>Akaraterő helyett tudatos környezetalakítás: 6–10 másodperces nyitási késleltetés (−36–38% használat), telefonmentes hálószoba, kézírásos és átolvasott jegyzetek (g = 0,421), valamint indokolt, szemkontaktusos jelenlét társaságban.</p>
+              </div>
+              <div class="tag-row">
+                <span class="tag-pill">6–10 mp késleltetés</span>
+                <span class="tag-pill">Kézírásos jegyzet</span>
+                <span class="tag-pill">Telefonmentes háló</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Mirrored Myth vs. Reality Section in Matrix View -->
+        <section class="section-card">
+          <div class="section-header">
+            <span class="chapter-eyebrow">Gyors tényellenőrzés</span>
+            <h2>Mítosz vs. valóság</h2>
+            <p class="section-subtitle">A hat leggyakoribb tévhit és a tudományos bizonyítékok egy pillantással.</p>
+          </div>
+          <div class="myth-grid" id="matrix-myth-slot"></div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         SHARED INTERACTIVE KISLEXIKON (BOTTOM SECTION)
+         ==================================================================== -->
+    <section id="lexicon-section" class="section-card" aria-labelledby="lexicon-heading">
+      <div class="section-header">
+        <span class="chapter-eyebrow">Interaktív kislexikon</span>
+        <h2 id="lexicon-heading">Tudományos fogalomtár</h2>
+        <p class="section-subtitle">Kattints bármelyik szócikkre a részletes magyarázat megnyitásához, vagy mutass rá a cikkben szaggatottan aláhúzott szakkifejezésekre.</p>
+      </div>
+
+      <div class="lexicon-grid" id="lexicon-grid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p class="footer-brand">TanárBlog | Digitális eszközök, agy és viselkedés</p>
+    <p class="footer-note">Szisztematikus áttekintések, metaanalízisek, randomizált kísérletek és az ABCD-vizsgálat nemzetközi szakirodalma alapján (2026).</p>
+  </footer>
+
+  <!-- Inline Glossary Floating Popover -->
+  <div id="glossary-popover" role="tooltip" aria-hidden="true">
+    <div class="popover-head">
+      <h4 class="popover-title" id="popover-title"></h4>
+      <button type="button" class="popover-close" id="popover-close" aria-label="Bezárás">×</button>
+    </div>
+    <p class="popover-body" id="popover-body"></p>
+  </div>
+
+  <!-- SVG Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="lightbox-title">Ábra nagyított nézetben</h3>
+        <button type="button" class="modal-close" id="lightbox-close" aria-label="Ablak bezárása">×</button>
+      </div>
+      <div class="lightbox-body" id="lightbox-body"></div>
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Kislexikon Detail Modal -->
+  <div id="glossary-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="glossary-modal-title" aria-hidden="true">
+    <div class="modal-dialog glossary-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="glossary-modal-title"></h3>
+        <button type="button" class="modal-close" id="glossary-modal-close" aria-label="Ablak bezárása">×</button>
+      </div>
+      <div class="glossary-modal-body">
+        <p id="glossary-modal-def"></p>
+        <div class="glossary-context-box">
+          <span class="glossary-context-label">Miért fontos a cikkben?</span>
+          <span id="glossary-modal-context"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
